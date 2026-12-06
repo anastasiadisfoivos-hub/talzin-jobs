@@ -1,0 +1,229 @@
+{
+ "schema": "talzin.jobs/4.0",
+ "query": {
+  "title": "medical assistant",
+  "country": "AU",
+  "as_of": "2026-11-30"
+ },
+ "status": "ok",
+ "job": {
+  "isco": "3256",
+  "title": "Medical assistants",
+  "title_en": "Medical assistants",
+  "match_source": "curated map (en)",
+  "choice": 0,
+  "choices": [
+   {
+    "isco": "3256",
+    "title": "Medical assistants"
+   }
+  ]
+ },
+ "unit": {
+  "country": "AU",
+  "sector": "Medical Technician",
+  "scope": "country x Indeed occupational sector",
+  "mapping": "hand-curated ISCO-08 → Indeed sector map (Talzin)"
+ },
+ "radar": {
+  "kind": "measurement (what was published by the as-of date), never a forecast",
+  "data_through": "2026-11-13",
+  "series_flags": [],
+  "unit": {
+   "level_vs_feb2020_pct": 48.0,
+   "level_vs_12m_ago_pct": -7.2,
+   "momentum_1m_pct": -6.4,
+   "momentum_3m_pct": 0.2,
+   "momentum_6m_pct": -17.6,
+   "acceleration_log": 0.1972,
+   "tendency": {
+    "label": "no consistent tendency",
+    "direction_consistency": 0.667,
+    "speed_consistency_t": -1.1,
+    "definition": "last six 28-day steps: consistent if >= 5 of 6 point the same way and |mean step / standard error| >= 2 (a 'marble': steady speed and direction)"
+   },
+   "vs_country_market": {
+    "momentum_3m_minus_market_log": -0.0309,
+    "momentum_6m_minus_market_log": -0.1908
+   },
+   "rank_in_country": {
+    "rank_by_6m_momentum": 43,
+    "of": 47,
+    "percentile": 0.09
+   },
+   "volatility_28d_steps_log": 0.0717,
+   "cross_country": {
+    "comovers": "FR|Logistic Support (r=0.45); CA|Scientific Research & Development (r=0.43); CA|Marketing (r=0.39)",
+    "leaders": null,
+    "n_leaders": 0,
+    "lead_pending_log": 0.0,
+    "window_months": 36,
+    "definition": "monthly changes, last 36 months from 2021-01; leaders = other-country units whose change k=1..3 months earlier correlates >= 0.6 (and more than at lag 0); lead_pending = the change they have already made, scaled by the lagged slope"
+   },
+   "ai_exposure_sector_mean": 0.254
+  },
+  "country_market": {
+   "all_jobs": {
+    "level_vs_feb2020_pct": 52.1,
+    "level_vs_12m_ago_pct": 1.9,
+    "momentum_3m_pct": 3.3,
+    "momentum_6m_pct": -0.3,
+    "tendency": "no consistent tendency"
+   },
+   "new_postings_flow": {
+    "new_vs_total_vs_feb2020_pct": -15.9,
+    "new_postings_3m_pct": -2.0,
+    "new_vs_total_change_3m_log": -0.0535,
+    "definition": "Indeed 'new postings' (<= 7 days old) index vs total postings index; both are indices (Feb 2020 = 100), so this is the flow-to-stock ratio relative to Feb 2020, not a literal share"
+   },
+   "ai_mention_share": {
+    "status": "ok",
+    "share_of_postings_pct": 7.23,
+    "change_6m_pct_points": 0.28,
+    "data_through": "2026-10-31",
+    "definition": "share of the country's Indeed postings mentioning AI terms (28-day mean)"
+   }
+  }
+ },
+ "similar_roles": {
+  "status": "ok",
+  "rule": "O*NET skill overlap >= 0.8, different Indeed sector, at most 2 per sector, top 5",
+  "roles": [
+   {
+    "isco": "3222",
+    "title_en": "Midwifery associate professionals",
+    "skill_overlap": 0.9233,
+    "unit_sector": "Nursing",
+    "level_vs_feb2020_pct": null,
+    "momentum_6m_pct": -9.2,
+    "tendency": "no consistent tendency",
+    "series_flags": [
+     "series break"
+    ]
+   },
+   {
+    "isco": "5329",
+    "title_en": "Personal care workers in health services not elsewhere classified",
+    "skill_overlap": 0.9027,
+    "unit_sector": "Personal Care & Home Health",
+    "level_vs_feb2020_pct": 132.0,
+    "momentum_6m_pct": 7.4,
+    "tendency": "no consistent tendency"
+   },
+   {
+    "isco": "2267",
+    "title_en": "Optometrists and ophthalmic opticians",
+    "skill_overlap": 0.8414,
+    "unit_sector": "Physicians & Surgeons",
+    "level_vs_feb2020_pct": 13.6,
+    "momentum_6m_pct": -23.2,
+    "tendency": "no consistent tendency"
+   },
+   {
+    "isco": "2221",
+    "title_en": "Nursing professionals",
+    "skill_overlap": 0.8188,
+    "unit_sector": "Nursing",
+    "level_vs_feb2020_pct": null,
+    "momentum_6m_pct": -9.2,
+    "tendency": "no consistent tendency",
+    "series_flags": [
+     "series break"
+    ]
+   }
+  ]
+ },
+ "ai_exposure": {
+  "status": "ok",
+  "level": "medium",
+  "percentile": 64,
+  "score": 0.35,
+  "ilo_2023_percentile": 72,
+  "definition": "technical potential of GenAI to perform the occupation's tasks (0-1); not a forecast of job loss",
+  "scope": "global (task-based; ISCO-08 4-digit family)",
+  "source": "ILO-NASK refined global GenAI exposure index, Gmyrek et al. 2025 (ILO Working Paper 140), CC BY 4.0, via the Talzin card data engine v2 (vendored)"
+ },
+ "outlook": {
+  "kind": "expected range around no change (calibrated), not a model forecast",
+  "statement": "Talzin's 2026 exam showed no model beat 'no change' for 3–6-month sector demand; these ranges were calibrated.",
+  "centre": "no change: the current level (28-day mean ending on the radar's data_through day)",
+  "band_method": "adaptive conformal intervals of the no-change method (24-month pool of scaled errors, coverage feedback), chosen because its Talzin exam (Dec 2026) coverage at 3 and 6 months was the closest to 50% / 90% of the three tested bands",
+  "origin": "2026-11-30",
+  "data_through": "2026-11-13",
+  "ranges_file_sha256": "cad177bb7d3e27ef5f289f3d0e2a805191cbe3c86f08c121cd01516c464a0b57",
+  "exam": {
+   "run_utc": "2026-12-06T01:15:55Z",
+   "verdict": "NOT PASS for the pre-registered model (P2)",
+   "what_it_showed": "no model beat 'no change' at 3 months; at 6 months only a non-chosen model did, which by the pre-registered rules does not count",
+   "coverage_50_90_of_each_band": {
+    "h3": {
+     "no change": [
+      0.5,
+      0.95
+     ],
+     "model P1": [
+      0.53,
+      0.96
+     ],
+     "model P2 (pre-registered)": [
+      0.51,
+      0.94
+     ]
+    },
+    "h6": {
+     "no change": [
+      0.44,
+      0.89
+     ],
+     "model P1": [
+      0.41,
+      0.88
+     ],
+     "model P2 (pre-registered)": [
+      0.42,
+      0.86
+     ]
+    }
+   }
+  },
+  "ranges": {
+   "h3": {
+    "target_month": "2027-02",
+    "range50_pct": [
+     -9.5,
+     10.5
+    ],
+    "range90_pct": [
+     -27.8,
+     38.5
+    ],
+    "label": "expected to stay within ±38%",
+    "label_detail": "90% range for the 2027-02 monthly level vs the current level",
+    "uncertainty": "wide uncertainty",
+    "uncertainty_rule": "wide if the 90% half-width exceeds the median over all units at this horizon (17.0%)"
+   },
+   "h6": {
+    "target_month": "2027-05",
+    "range50_pct": [
+     -12.7,
+     14.6
+    ],
+    "range90_pct": [
+     -34.8,
+     53.4
+    ],
+    "label": "expected to stay within ±53%",
+    "label_detail": "90% range for the 2027-05 monthly level vs the current level",
+    "uncertainty": "wide uncertainty",
+    "uncertainty_rule": "wide if the 90% half-width exceeds the median over all units at this horizon (22.9%)"
+   }
+  }
+ },
+ "attribution": [
+  "Indeed Hiring Lab Job Postings Index (CC BY 4.0), real-time vintages 2021-2026 (last: 2026-11-17, data through 2026-11-13)",
+  "Indeed Hiring Lab AI tracker (CC BY 4.0), real-time vintages 2024-2026 (data through 2026-10-31)",
+  "Includes information from the O*NET 30.1 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under CC BY 4.0; modified by Talzin (mapped to ISCO-08, aggregated, correlated). USDOL/ETA has not approved, endorsed or tested these modifications.",
+  "ESCO, European Commission",
+  "ILO-NASK GenAI exposure index (ILO WP140, CC BY 4.0); adaptation not endorsed by the ILO"
+ ]
+}

@@ -1,0 +1,205 @@
+{
+ "schema": "talzin.jobs/4.0",
+ "query": {
+  "title": "civil engineer",
+  "country": "GB",
+  "as_of": "2026-11-30"
+ },
+ "status": "ok",
+ "job": {
+  "isco": "2142",
+  "title": "Civil engineers",
+  "title_en": "Civil engineers",
+  "match_source": "curated map (en)",
+  "choice": 0,
+  "choices": [
+   {
+    "isco": "2142",
+    "title": "Civil engineers"
+   }
+  ]
+ },
+ "unit": {
+  "country": "GB",
+  "sector": "Civil Engineering",
+  "scope": "country x Indeed occupational sector",
+  "mapping": "hand-curated ISCO-08 → Indeed sector map (Talzin)"
+ },
+ "radar": {
+  "kind": "measurement (what was published by the as-of date), never a forecast",
+  "data_through": "2026-11-13",
+  "series_flags": [],
+  "unit": {
+   "level_vs_feb2020_pct": 51.4,
+   "level_vs_12m_ago_pct": 39.3,
+   "momentum_1m_pct": 7.3,
+   "momentum_3m_pct": 22.0,
+   "momentum_6m_pct": 45.5,
+   "acceleration_log": 0.0223,
+   "tendency": {
+    "label": "consistent rise",
+    "direction_consistency": 1.0,
+    "speed_consistency_t": 4.53,
+    "definition": "last six 28-day steps: consistent if >= 5 of 6 point the same way and |mean step / standard error| >= 2 (a 'marble': steady speed and direction)"
+   },
+   "vs_country_market": {
+    "momentum_3m_minus_market_log": 0.182,
+    "momentum_6m_minus_market_log": 0.3822
+   },
+   "rank_in_country": {
+    "rank_by_6m_momentum": 1,
+    "of": 49,
+    "percentile": 1.0
+   },
+   "volatility_28d_steps_log": 0.0338,
+   "cross_country": {
+    "comovers": "US|Media & Communications (r=0.58); US|Project Management (r=0.55); US|Accounting (r=0.54)",
+    "leaders": null,
+    "n_leaders": 0,
+    "lead_pending_log": 0.0,
+    "window_months": 36,
+    "definition": "monthly changes, last 36 months from 2021-01; leaders = other-country units whose change k=1..3 months earlier correlates >= 0.6 (and more than at lag 0); lead_pending = the change they have already made, scaled by the lagged slope"
+   },
+   "ai_exposure_sector_mean": 0.336
+  },
+  "country_market": {
+   "all_jobs": {
+    "level_vs_feb2020_pct": -30.2,
+    "level_vs_12m_ago_pct": -7.4,
+    "momentum_3m_pct": 1.7,
+    "momentum_6m_pct": -0.7,
+    "tendency": "no consistent tendency"
+   },
+   "new_postings_flow": {
+    "new_vs_total_vs_feb2020_pct": 25.6,
+    "new_postings_3m_pct": 6.8,
+    "new_vs_total_change_3m_log": 0.0495,
+    "definition": "Indeed 'new postings' (<= 7 days old) index vs total postings index; both are indices (Feb 2020 = 100), so this is the flow-to-stock ratio relative to Feb 2020, not a literal share"
+   },
+   "ai_mention_share": {
+    "status": "ok",
+    "share_of_postings_pct": 10.25,
+    "change_6m_pct_points": 1.67,
+    "data_through": "2026-10-31",
+    "definition": "share of the country's Indeed postings mentioning AI terms (28-day mean)"
+   }
+  }
+ },
+ "similar_roles": {
+  "status": "ok",
+  "rule": "O*NET skill overlap >= 0.8, different Indeed sector, at most 2 per sector, top 5",
+  "roles": [
+   {
+    "isco": "2164",
+    "title_en": "Town and traffic planners",
+    "skill_overlap": 0.88,
+    "unit_sector": "Architecture",
+    "level_vs_feb2020_pct": -23.9,
+    "momentum_6m_pct": 1.5,
+    "tendency": "no consistent tendency"
+   },
+   {
+    "isco": "2149",
+    "title_en": "Engineering professionals not elsewhere classified",
+    "skill_overlap": 0.8092,
+    "unit_sector": "Industrial Engineering",
+    "level_vs_feb2020_pct": 13.9,
+    "momentum_6m_pct": -2.0,
+    "tendency": "no consistent tendency"
+   }
+  ]
+ },
+ "ai_exposure": {
+  "status": "ok",
+  "level": "low",
+  "percentile": 56,
+  "score": 0.3,
+  "ilo_2023_percentile": 64,
+  "definition": "technical potential of GenAI to perform the occupation's tasks (0-1); not a forecast of job loss",
+  "scope": "global (task-based; ISCO-08 4-digit family)",
+  "source": "ILO-NASK refined global GenAI exposure index, Gmyrek et al. 2025 (ILO Working Paper 140), CC BY 4.0, via the Talzin card data engine v2 (vendored)"
+ },
+ "outlook": {
+  "kind": "expected range around no change (calibrated), not a model forecast",
+  "statement": "Talzin's 2026 exam showed no model beat 'no change' for 3–6-month sector demand; these ranges were calibrated.",
+  "centre": "no change: the current level (28-day mean ending on the radar's data_through day)",
+  "band_method": "adaptive conformal intervals of the no-change method (24-month pool of scaled errors, coverage feedback), chosen because its Talzin exam (Dec 2026) coverage at 3 and 6 months was the closest to 50% / 90% of the three tested bands",
+  "origin": "2026-11-30",
+  "data_through": "2026-11-13",
+  "ranges_file_sha256": "cad177bb7d3e27ef5f289f3d0e2a805191cbe3c86f08c121cd01516c464a0b57",
+  "exam": {
+   "run_utc": "2026-12-06T01:15:55Z",
+   "verdict": "NOT PASS for the pre-registered model (P2)",
+   "what_it_showed": "no model beat 'no change' at 3 months; at 6 months only a non-chosen model did, which by the pre-registered rules does not count",
+   "coverage_50_90_of_each_band": {
+    "h3": {
+     "no change": [
+      0.5,
+      0.95
+     ],
+     "model P1": [
+      0.53,
+      0.96
+     ],
+     "model P2 (pre-registered)": [
+      0.51,
+      0.94
+     ]
+    },
+    "h6": {
+     "no change": [
+      0.44,
+      0.89
+     ],
+     "model P1": [
+      0.41,
+      0.88
+     ],
+     "model P2 (pre-registered)": [
+      0.42,
+      0.86
+     ]
+    }
+   }
+  },
+  "ranges": {
+   "h3": {
+    "target_month": "2027-02",
+    "range50_pct": [
+     -7.3,
+     7.9
+    ],
+    "range90_pct": [
+     -21.9,
+     28.1
+    ],
+    "label": "expected to stay within ±28%",
+    "label_detail": "90% range for the 2027-02 monthly level vs the current level",
+    "uncertainty": "wide uncertainty",
+    "uncertainty_rule": "wide if the 90% half-width exceeds the median over all units at this horizon (17.0%)"
+   },
+   "h6": {
+    "target_month": "2027-05",
+    "range50_pct": [
+     -9.8,
+     10.9
+    ],
+    "range90_pct": [
+     -27.7,
+     38.4
+    ],
+    "label": "expected to stay within ±38%",
+    "label_detail": "90% range for the 2027-05 monthly level vs the current level",
+    "uncertainty": "wide uncertainty",
+    "uncertainty_rule": "wide if the 90% half-width exceeds the median over all units at this horizon (22.9%)"
+   }
+  }
+ },
+ "attribution": [
+  "Indeed Hiring Lab Job Postings Index (CC BY 4.0), real-time vintages 2021-2026 (last: 2026-11-17, data through 2026-11-13)",
+  "Indeed Hiring Lab AI tracker (CC BY 4.0), real-time vintages 2024-2026 (data through 2026-10-31)",
+  "Includes information from the O*NET 30.1 Database by the U.S. Department of Labor, Employment and Training Administration (USDOL/ETA), used under CC BY 4.0; modified by Talzin (mapped to ISCO-08, aggregated, correlated). USDOL/ETA has not approved, endorsed or tested these modifications.",
+  "ESCO, European Commission",
+  "ILO-NASK GenAI exposure index (ILO WP140, CC BY 4.0); adaptation not endorsed by the ILO"
+ ]
+}

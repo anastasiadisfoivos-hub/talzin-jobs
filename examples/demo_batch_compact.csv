@@ -1,0 +1,601 @@
+title,country,status,isco,sector,level_vs_feb2020_pct,momentum_6m_pct,tendency,n_leaders,series_flags,h3_range90_pct,h3_label,h3_uncertainty,h6_range90_pct,h6_label,h6_uncertainty
+software engineer,AU,ok,2512,Software Development,1.9,-14.1,no consistent tendency,0.0,,-14.0..16.3,expected to stay within ±16%,narrow uncertainty,-18.0..21.9,expected to stay within ±22%,narrow uncertainty
+software engineer,CA,ok,2512,Software Development,-24.1,-3.0,no consistent tendency,0.0,,-11.0..12.4,expected to stay within ±12%,narrow uncertainty,-14.2..16.6,expected to stay within ±17%,narrow uncertainty
+software engineer,DE,ok,2512,Software Development,-51.7,-9.8,consistent fall,0.0,,-9.0..9.9,expected to stay within ±10%,narrow uncertainty,-11.6..13.2,expected to stay within ±13%,narrow uncertainty
+software engineer,FR,ok,2512,Software Development,-48.7,-3.2,no consistent tendency,1.0,,-10.3..11.5,expected to stay within ±12%,narrow uncertainty,-13.3..15.4,expected to stay within ±15%,narrow uncertainty
+software engineer,GB,ok,2512,Software Development,-38.9,-2.9,no consistent tendency,0.0,,-9.5..10.4,expected to stay within ±10%,narrow uncertainty,-12.2..13.9,expected to stay within ±14%,narrow uncertainty
+software engineer,US,ok,2512,Software Development,-18.9,9.3,no consistent tendency,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+software engineer,ES,ok,2512,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+software engineer,IE,ok,2512,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+software engineer,IT,ok,2512,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+software engineer,NL,ok,2512,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+data scientist,AU,ok,2120,Data & Analytics,-24.1,-21.3,no consistent tendency,0.0,series renamed,-24.9..33.2,expected to stay within ±33%,wide uncertainty,-31.4..45.8,expected to stay within ±46%,wide uncertainty
+data scientist,CA,ok,2120,Data & Analytics,-11.5,-10.6,no consistent tendency,0.0,series renamed,-14.0..16.3,expected to stay within ±16%,narrow uncertainty,-17.9..21.9,expected to stay within ±22%,narrow uncertainty
+data scientist,DE,ok,2120,Data & Analytics,-27.1,-8.9,consistent fall,0.0,series renamed,-10.5..11.7,expected to stay within ±12%,narrow uncertainty,-13.5..15.6,expected to stay within ±16%,narrow uncertainty
+data scientist,FR,ok,2120,ALL,-10.8,-6.9,consistent fall,0.0,,-12.4..14.1,expected to stay within ±14%,narrow uncertainty,-15.9..18.9,expected to stay within ±19%,narrow uncertainty
+data scientist,GB,ok,2120,Data & Analytics,-50.0,-11.3,consistent fall,0.0,series renamed,-10.9..12.3,expected to stay within ±12%,narrow uncertainty,-14.1..16.4,expected to stay within ±16%,narrow uncertainty
+data scientist,US,ok,2120,Data & Analytics,-37.8,-0.4,no consistent tendency,0.0,series renamed,-9.5..10.4,expected to stay within ±10%,narrow uncertainty,-12.2..13.9,expected to stay within ±14%,narrow uncertainty
+data scientist,ES,ok,2120,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+data scientist,IE,ok,2120,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+data scientist,IT,ok,2120,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+data scientist,NL,ok,2120,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+data analyst,AU,ok,2511,Data & Analytics,-24.1,-21.3,no consistent tendency,0.0,series renamed,-24.9..33.2,expected to stay within ±33%,wide uncertainty,-31.4..45.8,expected to stay within ±46%,wide uncertainty
+data analyst,CA,ok,2511,Data & Analytics,-11.5,-10.6,no consistent tendency,0.0,series renamed,-14.0..16.3,expected to stay within ±16%,narrow uncertainty,-17.9..21.9,expected to stay within ±22%,narrow uncertainty
+data analyst,DE,ok,2511,Data & Analytics,-27.1,-8.9,consistent fall,0.0,series renamed,-10.5..11.7,expected to stay within ±12%,narrow uncertainty,-13.5..15.6,expected to stay within ±16%,narrow uncertainty
+data analyst,FR,ok,2511,IT Systems & Solutions,-36.4,-1.3,no consistent tendency,0.0,series renamed,-9.4..10.3,expected to stay within ±10%,narrow uncertainty,-12.1..13.8,expected to stay within ±14%,narrow uncertainty
+data analyst,GB,ok,2511,Data & Analytics,-50.0,-11.3,consistent fall,0.0,series renamed,-10.9..12.3,expected to stay within ±12%,narrow uncertainty,-14.1..16.4,expected to stay within ±16%,narrow uncertainty
+data analyst,US,ok,2511,Data & Analytics,-37.8,-0.4,no consistent tendency,0.0,series renamed,-9.5..10.4,expected to stay within ±10%,narrow uncertainty,-12.2..13.9,expected to stay within ±14%,narrow uncertainty
+data analyst,ES,ok,2511,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+data analyst,IE,ok,2511,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+data analyst,IT,ok,2511,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+data analyst,NL,ok,2511,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+data engineer,AU,ok,2521,Data & Analytics,-24.1,-21.3,no consistent tendency,0.0,series renamed,-24.9..33.2,expected to stay within ±33%,wide uncertainty,-31.4..45.8,expected to stay within ±46%,wide uncertainty
+data engineer,CA,ok,2521,Data & Analytics,-11.5,-10.6,no consistent tendency,0.0,series renamed,-14.0..16.3,expected to stay within ±16%,narrow uncertainty,-17.9..21.9,expected to stay within ±22%,narrow uncertainty
+data engineer,DE,ok,2521,Data & Analytics,-27.1,-8.9,consistent fall,0.0,series renamed,-10.5..11.7,expected to stay within ±12%,narrow uncertainty,-13.5..15.6,expected to stay within ±16%,narrow uncertainty
+data engineer,FR,ok,2521,Software Development,-48.7,-3.2,no consistent tendency,1.0,,-10.3..11.5,expected to stay within ±12%,narrow uncertainty,-13.3..15.4,expected to stay within ±15%,narrow uncertainty
+data engineer,GB,ok,2521,Data & Analytics,-50.0,-11.3,consistent fall,0.0,series renamed,-10.9..12.3,expected to stay within ±12%,narrow uncertainty,-14.1..16.4,expected to stay within ±16%,narrow uncertainty
+data engineer,US,ok,2521,Data & Analytics,-37.8,-0.4,no consistent tendency,0.0,series renamed,-9.5..10.4,expected to stay within ±10%,narrow uncertainty,-12.2..13.9,expected to stay within ±14%,narrow uncertainty
+data engineer,ES,ok,2521,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+data engineer,IE,ok,2521,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+data engineer,IT,ok,2521,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+data engineer,NL,ok,2521,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+machine learning engineer,AU,ok,2512,Data & Analytics,-24.1,-21.3,no consistent tendency,0.0,series renamed,-24.9..33.2,expected to stay within ±33%,wide uncertainty,-31.4..45.8,expected to stay within ±46%,wide uncertainty
+machine learning engineer,CA,ok,2512,Data & Analytics,-11.5,-10.6,no consistent tendency,0.0,series renamed,-14.0..16.3,expected to stay within ±16%,narrow uncertainty,-17.9..21.9,expected to stay within ±22%,narrow uncertainty
+machine learning engineer,DE,ok,2512,Data & Analytics,-27.1,-8.9,consistent fall,0.0,series renamed,-10.5..11.7,expected to stay within ±12%,narrow uncertainty,-13.5..15.6,expected to stay within ±16%,narrow uncertainty
+machine learning engineer,FR,ok,2512,Software Development,-48.7,-3.2,no consistent tendency,1.0,,-10.3..11.5,expected to stay within ±12%,narrow uncertainty,-13.3..15.4,expected to stay within ±15%,narrow uncertainty
+machine learning engineer,GB,ok,2512,Data & Analytics,-50.0,-11.3,consistent fall,0.0,series renamed,-10.9..12.3,expected to stay within ±12%,narrow uncertainty,-14.1..16.4,expected to stay within ±16%,narrow uncertainty
+machine learning engineer,US,ok,2512,Data & Analytics,-37.8,-0.4,no consistent tendency,0.0,series renamed,-9.5..10.4,expected to stay within ±10%,narrow uncertainty,-12.2..13.9,expected to stay within ±14%,narrow uncertainty
+machine learning engineer,ES,ok,2512,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+machine learning engineer,IE,ok,2512,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+machine learning engineer,IT,ok,2512,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+machine learning engineer,NL,ok,2512,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+frontend developer,AU,ok,2513,Software Development,1.9,-14.1,no consistent tendency,0.0,,-14.0..16.3,expected to stay within ±16%,narrow uncertainty,-18.0..21.9,expected to stay within ±22%,narrow uncertainty
+frontend developer,CA,ok,2513,Software Development,-24.1,-3.0,no consistent tendency,0.0,,-11.0..12.4,expected to stay within ±12%,narrow uncertainty,-14.2..16.6,expected to stay within ±17%,narrow uncertainty
+frontend developer,DE,ok,2513,Software Development,-51.7,-9.8,consistent fall,0.0,,-9.0..9.9,expected to stay within ±10%,narrow uncertainty,-11.6..13.2,expected to stay within ±13%,narrow uncertainty
+frontend developer,FR,ok,2513,Software Development,-48.7,-3.2,no consistent tendency,1.0,,-10.3..11.5,expected to stay within ±12%,narrow uncertainty,-13.3..15.4,expected to stay within ±15%,narrow uncertainty
+frontend developer,GB,ok,2513,Software Development,-38.9,-2.9,no consistent tendency,0.0,,-9.5..10.4,expected to stay within ±10%,narrow uncertainty,-12.2..13.9,expected to stay within ±14%,narrow uncertainty
+frontend developer,US,ok,2513,Software Development,-18.9,9.3,no consistent tendency,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+frontend developer,ES,ok,2513,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+frontend developer,IE,ok,2513,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+frontend developer,IT,ok,2513,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+frontend developer,NL,ok,2513,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+backend developer,AU,ok,2512,Software Development,1.9,-14.1,no consistent tendency,0.0,,-14.0..16.3,expected to stay within ±16%,narrow uncertainty,-18.0..21.9,expected to stay within ±22%,narrow uncertainty
+backend developer,CA,ok,2512,Software Development,-24.1,-3.0,no consistent tendency,0.0,,-11.0..12.4,expected to stay within ±12%,narrow uncertainty,-14.2..16.6,expected to stay within ±17%,narrow uncertainty
+backend developer,DE,ok,2512,Software Development,-51.7,-9.8,consistent fall,0.0,,-9.0..9.9,expected to stay within ±10%,narrow uncertainty,-11.6..13.2,expected to stay within ±13%,narrow uncertainty
+backend developer,FR,ok,2512,Software Development,-48.7,-3.2,no consistent tendency,1.0,,-10.3..11.5,expected to stay within ±12%,narrow uncertainty,-13.3..15.4,expected to stay within ±15%,narrow uncertainty
+backend developer,GB,ok,2512,Software Development,-38.9,-2.9,no consistent tendency,0.0,,-9.5..10.4,expected to stay within ±10%,narrow uncertainty,-12.2..13.9,expected to stay within ±14%,narrow uncertainty
+backend developer,US,ok,2512,Software Development,-18.9,9.3,no consistent tendency,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+backend developer,ES,ok,2512,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+backend developer,IE,ok,2512,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+backend developer,IT,ok,2512,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+backend developer,NL,ok,2512,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+full stack developer,AU,ok,2512,Software Development,1.9,-14.1,no consistent tendency,0.0,,-14.0..16.3,expected to stay within ±16%,narrow uncertainty,-18.0..21.9,expected to stay within ±22%,narrow uncertainty
+full stack developer,CA,ok,2512,Software Development,-24.1,-3.0,no consistent tendency,0.0,,-11.0..12.4,expected to stay within ±12%,narrow uncertainty,-14.2..16.6,expected to stay within ±17%,narrow uncertainty
+full stack developer,DE,ok,2512,Software Development,-51.7,-9.8,consistent fall,0.0,,-9.0..9.9,expected to stay within ±10%,narrow uncertainty,-11.6..13.2,expected to stay within ±13%,narrow uncertainty
+full stack developer,FR,ok,2512,Software Development,-48.7,-3.2,no consistent tendency,1.0,,-10.3..11.5,expected to stay within ±12%,narrow uncertainty,-13.3..15.4,expected to stay within ±15%,narrow uncertainty
+full stack developer,GB,ok,2512,Software Development,-38.9,-2.9,no consistent tendency,0.0,,-9.5..10.4,expected to stay within ±10%,narrow uncertainty,-12.2..13.9,expected to stay within ±14%,narrow uncertainty
+full stack developer,US,ok,2512,Software Development,-18.9,9.3,no consistent tendency,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+full stack developer,ES,ok,2512,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+full stack developer,IE,ok,2512,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+full stack developer,IT,ok,2512,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+full stack developer,NL,ok,2512,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+devops engineer,AU,ok,2512,Software Development,1.9,-14.1,no consistent tendency,0.0,,-14.0..16.3,expected to stay within ±16%,narrow uncertainty,-18.0..21.9,expected to stay within ±22%,narrow uncertainty
+devops engineer,CA,ok,2512,Software Development,-24.1,-3.0,no consistent tendency,0.0,,-11.0..12.4,expected to stay within ±12%,narrow uncertainty,-14.2..16.6,expected to stay within ±17%,narrow uncertainty
+devops engineer,DE,ok,2512,Software Development,-51.7,-9.8,consistent fall,0.0,,-9.0..9.9,expected to stay within ±10%,narrow uncertainty,-11.6..13.2,expected to stay within ±13%,narrow uncertainty
+devops engineer,FR,ok,2512,Software Development,-48.7,-3.2,no consistent tendency,1.0,,-10.3..11.5,expected to stay within ±12%,narrow uncertainty,-13.3..15.4,expected to stay within ±15%,narrow uncertainty
+devops engineer,GB,ok,2512,Software Development,-38.9,-2.9,no consistent tendency,0.0,,-9.5..10.4,expected to stay within ±10%,narrow uncertainty,-12.2..13.9,expected to stay within ±14%,narrow uncertainty
+devops engineer,US,ok,2512,Software Development,-18.9,9.3,no consistent tendency,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+devops engineer,ES,ok,2512,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+devops engineer,IE,ok,2512,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+devops engineer,IT,ok,2512,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+devops engineer,NL,ok,2512,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+IT support,AU,ok,3512,"IT Infrastructure, Operations & Support",9.5,-2.9,no consistent tendency,0.0,series renamed,-17.2..20.7,expected to stay within ±21%,wide uncertainty,-21.9..28.1,expected to stay within ±28%,wide uncertainty
+IT support,CA,ok,3512,"IT Infrastructure, Operations & Support",-34.2,-1.3,no consistent tendency,0.0,series renamed,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+IT support,DE,ok,3512,"IT Infrastructure, Operations & Support",-36.6,-8.7,consistent fall,0.0,series renamed,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+IT support,FR,ok,3512,"IT Infrastructure, Operations & Support",-37.7,-10.4,no consistent tendency,0.0,series renamed,-9.9..11.0,expected to stay within ±11%,narrow uncertainty,-12.8..14.7,expected to stay within ±15%,narrow uncertainty
+IT support,GB,ok,3512,"IT Infrastructure, Operations & Support",-52.5,-7.6,no consistent tendency,0.0,series renamed,-11.9..13.5,expected to stay within ±14%,narrow uncertainty,-15.3..18.0,expected to stay within ±18%,narrow uncertainty
+IT support,US,ok,3512,"IT Infrastructure, Operations & Support",-30.5,-1.0,no consistent tendency,0.0,series renamed,-8.6..9.4,expected to stay within ±9%,narrow uncertainty,-11.1..12.5,expected to stay within ±12%,narrow uncertainty
+IT support,ES,ok,3512,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+IT support,IE,ok,3512,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+IT support,IT,ok,3512,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+IT support,NL,ok,3512,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+systems administrator,AU,ok,2522,"IT Infrastructure, Operations & Support",9.5,-2.9,no consistent tendency,0.0,series renamed,-17.2..20.7,expected to stay within ±21%,wide uncertainty,-21.9..28.1,expected to stay within ±28%,wide uncertainty
+systems administrator,CA,ok,2522,"IT Infrastructure, Operations & Support",-34.2,-1.3,no consistent tendency,0.0,series renamed,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+systems administrator,DE,ok,2522,"IT Infrastructure, Operations & Support",-36.6,-8.7,consistent fall,0.0,series renamed,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+systems administrator,FR,ok,2522,"IT Infrastructure, Operations & Support",-37.7,-10.4,no consistent tendency,0.0,series renamed,-9.9..11.0,expected to stay within ±11%,narrow uncertainty,-12.8..14.7,expected to stay within ±15%,narrow uncertainty
+systems administrator,GB,ok,2522,"IT Infrastructure, Operations & Support",-52.5,-7.6,no consistent tendency,0.0,series renamed,-11.9..13.5,expected to stay within ±14%,narrow uncertainty,-15.3..18.0,expected to stay within ±18%,narrow uncertainty
+systems administrator,US,ok,2522,"IT Infrastructure, Operations & Support",-30.5,-1.0,no consistent tendency,0.0,series renamed,-8.6..9.4,expected to stay within ±9%,narrow uncertainty,-11.1..12.5,expected to stay within ±12%,narrow uncertainty
+systems administrator,ES,ok,2522,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+systems administrator,IE,ok,2522,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+systems administrator,IT,ok,2522,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+systems administrator,NL,ok,2522,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+cybersecurity analyst,AU,ok,2529,"IT Infrastructure, Operations & Support",9.5,-2.9,no consistent tendency,0.0,series renamed,-17.2..20.7,expected to stay within ±21%,wide uncertainty,-21.9..28.1,expected to stay within ±28%,wide uncertainty
+cybersecurity analyst,CA,ok,2529,"IT Infrastructure, Operations & Support",-34.2,-1.3,no consistent tendency,0.0,series renamed,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+cybersecurity analyst,DE,ok,2529,"IT Infrastructure, Operations & Support",-36.6,-8.7,consistent fall,0.0,series renamed,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+cybersecurity analyst,FR,ok,2529,"IT Infrastructure, Operations & Support",-37.7,-10.4,no consistent tendency,0.0,series renamed,-9.9..11.0,expected to stay within ±11%,narrow uncertainty,-12.8..14.7,expected to stay within ±15%,narrow uncertainty
+cybersecurity analyst,GB,ok,2529,"IT Infrastructure, Operations & Support",-52.5,-7.6,no consistent tendency,0.0,series renamed,-11.9..13.5,expected to stay within ±14%,narrow uncertainty,-15.3..18.0,expected to stay within ±18%,narrow uncertainty
+cybersecurity analyst,US,ok,2529,"IT Infrastructure, Operations & Support",-30.5,-1.0,no consistent tendency,0.0,series renamed,-8.6..9.4,expected to stay within ±9%,narrow uncertainty,-11.1..12.5,expected to stay within ±12%,narrow uncertainty
+cybersecurity analyst,ES,ok,2529,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+cybersecurity analyst,IE,ok,2529,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+cybersecurity analyst,IT,ok,2529,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+cybersecurity analyst,NL,ok,2529,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+product manager,AU,ok,1223,Scientific Research & Development,11.6,-4.7,no consistent tendency,0.0,,-12.6..14.4,expected to stay within ±14%,narrow uncertainty,-16.2..19.3,expected to stay within ±19%,narrow uncertainty
+product manager,CA,ok,1223,Scientific Research & Development,13.1,2.7,no consistent tendency,0.0,,-12.7..14.6,expected to stay within ±15%,narrow uncertainty,-16.3..19.5,expected to stay within ±20%,narrow uncertainty
+product manager,DE,ok,1223,Scientific Research & Development,-11.7,3.2,no consistent tendency,1.0,,-12.4..14.2,expected to stay within ±14%,narrow uncertainty,-16.0..19.0,expected to stay within ±19%,narrow uncertainty
+product manager,FR,ok,1223,Management,-7.0,-5.3,no consistent tendency,2.0,,-9.7..10.7,expected to stay within ±11%,narrow uncertainty,-12.5..14.3,expected to stay within ±14%,narrow uncertainty
+product manager,GB,ok,1223,Scientific Research & Development,-36.9,-5.3,no consistent tendency,0.0,,-18.6..22.9,expected to stay within ±23%,wide uncertainty,-23.7..31.0,expected to stay within ±31%,wide uncertainty
+product manager,US,ok,1223,Scientific Research & Development,-15.7,7.7,no consistent tendency,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+product manager,ES,ok,1223,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+product manager,IE,ok,1223,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+product manager,IT,ok,1223,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+product manager,NL,ok,1223,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+project manager,AU,ok,1219,Project Management,43.6,1.5,no consistent tendency,0.0,,-21.0..26.6,expected to stay within ±27%,wide uncertainty,-26.7..36.3,expected to stay within ±36%,wide uncertainty
+project manager,CA,ok,1219,Project Management,23.4,11.3,no consistent tendency,0.0,,-12.3..14.0,expected to stay within ±14%,narrow uncertainty,-15.8..18.7,expected to stay within ±19%,narrow uncertainty
+project manager,DE,ok,1219,Project Management,-19.0,-0.7,no consistent tendency,0.0,,-8.7..9.5,expected to stay within ±10%,narrow uncertainty,-11.3..12.7,expected to stay within ±13%,narrow uncertainty
+project manager,FR,ok,1219,Project Management,-31.4,-11.8,no consistent tendency,1.0,,-13.8..16.1,expected to stay within ±16%,narrow uncertainty,-17.8..21.6,expected to stay within ±22%,narrow uncertainty
+project manager,GB,ok,1219,Project Management,-24.7,-5.2,no consistent tendency,0.0,,-11.6..13.2,expected to stay within ±13%,narrow uncertainty,-15.0..17.6,expected to stay within ±18%,narrow uncertainty
+project manager,US,ok,1219,Project Management,18.1,10.4,consistent rise,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+project manager,ES,ok,1219,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+project manager,IE,ok,1219,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+project manager,IT,ok,1219,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+project manager,NL,ok,1219,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+business analyst,AU,ok,2421,IT Systems & Solutions,10.3,-9.2,no consistent tendency,1.0,series renamed,-20.7..26.1,expected to stay within ±26%,wide uncertainty,-26.3..35.6,expected to stay within ±36%,wide uncertainty
+business analyst,CA,ok,2421,IT Systems & Solutions,-14.1,1.5,no consistent tendency,0.0,series renamed,-9.3..10.3,expected to stay within ±10%,narrow uncertainty,-12.0..13.7,expected to stay within ±14%,narrow uncertainty
+business analyst,DE,ok,2421,IT Systems & Solutions,-20.4,-11.4,consistent fall,0.0,series renamed,-7.9..8.6,expected to stay within ±9%,narrow uncertainty,-10.2..11.4,expected to stay within ±11%,narrow uncertainty
+business analyst,FR,ok,2421,IT Systems & Solutions,-36.4,-1.3,no consistent tendency,0.0,series renamed,-9.4..10.3,expected to stay within ±10%,narrow uncertainty,-12.1..13.8,expected to stay within ±14%,narrow uncertainty
+business analyst,GB,ok,2421,IT Systems & Solutions,-38.2,-6.2,no consistent tendency,1.0,series renamed,-10.5..11.8,expected to stay within ±12%,narrow uncertainty,-13.6..15.7,expected to stay within ±16%,narrow uncertainty
+business analyst,US,ok,2421,IT Systems & Solutions,-22.6,6.9,no consistent tendency,0.0,series renamed,-9.8..10.9,expected to stay within ±11%,narrow uncertainty,-12.7..14.6,expected to stay within ±15%,narrow uncertainty
+business analyst,ES,ok,2421,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+business analyst,IE,ok,2421,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+business analyst,IT,ok,2421,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+business analyst,NL,ok,2421,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+UX designer,AU,ok,2513,Software Development,1.9,-14.1,no consistent tendency,0.0,,-14.0..16.3,expected to stay within ±16%,narrow uncertainty,-18.0..21.9,expected to stay within ±22%,narrow uncertainty
+UX designer,CA,ok,2513,Software Development,-24.1,-3.0,no consistent tendency,0.0,,-11.0..12.4,expected to stay within ±12%,narrow uncertainty,-14.2..16.6,expected to stay within ±17%,narrow uncertainty
+UX designer,DE,ok,2513,Software Development,-51.7,-9.8,consistent fall,0.0,,-9.0..9.9,expected to stay within ±10%,narrow uncertainty,-11.6..13.2,expected to stay within ±13%,narrow uncertainty
+UX designer,FR,ok,2513,Software Development,-48.7,-3.2,no consistent tendency,1.0,,-10.3..11.5,expected to stay within ±12%,narrow uncertainty,-13.3..15.4,expected to stay within ±15%,narrow uncertainty
+UX designer,GB,ok,2513,Software Development,-38.9,-2.9,no consistent tendency,0.0,,-9.5..10.4,expected to stay within ±10%,narrow uncertainty,-12.2..13.9,expected to stay within ±14%,narrow uncertainty
+UX designer,US,ok,2513,Software Development,-18.9,9.3,no consistent tendency,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+UX designer,ES,ok,2513,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+UX designer,IE,ok,2513,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+UX designer,IT,ok,2513,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+UX designer,NL,ok,2513,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+graphic designer,AU,ok,2166,Arts & Entertainment,2.7,-4.3,no consistent tendency,0.0,,-18.6..22.9,expected to stay within ±23%,wide uncertainty,-23.7..31.1,expected to stay within ±31%,wide uncertainty
+graphic designer,CA,ok,2166,Arts & Entertainment,-28.7,0.6,no consistent tendency,0.0,,-18.5..22.7,expected to stay within ±23%,wide uncertainty,-23.5..30.8,expected to stay within ±31%,wide uncertainty
+graphic designer,DE,ok,2166,Arts & Entertainment,-19.2,-3.0,no consistent tendency,0.0,,-17.7..21.5,expected to stay within ±22%,wide uncertainty,-22.6..29.2,expected to stay within ±29%,wide uncertainty
+graphic designer,FR,ok,2166,Arts & Entertainment,-30.5,-16.1,no consistent tendency,1.0,,-26.8..36.7,expected to stay within ±37%,wide uncertainty,-33.6..50.7,expected to stay within ±51%,wide uncertainty
+graphic designer,GB,ok,2166,Arts & Entertainment,-42.0,-10.3,no consistent tendency,1.0,,-17.1..20.6,expected to stay within ±21%,wide uncertainty,-21.8..27.9,expected to stay within ±28%,wide uncertainty
+graphic designer,US,ok,2166,Arts & Entertainment,-12.8,4.8,no consistent tendency,0.0,,-10.7..12.0,expected to stay within ±12%,narrow uncertainty,-13.8..16.0,expected to stay within ±16%,narrow uncertainty
+graphic designer,ES,ok,2166,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+graphic designer,IE,ok,2166,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+graphic designer,IT,ok,2166,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+graphic designer,NL,ok,2166,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+marketing manager,AU,ok,1221,Marketing,-3.8,-1.5,no consistent tendency,1.0,,-18.2..22.3,expected to stay within ±22%,wide uncertainty,-23.2..30.2,expected to stay within ±30%,wide uncertainty
+marketing manager,CA,ok,1221,Marketing,-17.1,-3.4,no consistent tendency,0.0,,-15.4..18.2,expected to stay within ±18%,wide uncertainty,-19.7..24.6,expected to stay within ±25%,wide uncertainty
+marketing manager,DE,ok,1221,Marketing,-36.8,-5.9,no consistent tendency,0.0,,-9.1..10.0,expected to stay within ±10%,narrow uncertainty,-11.7..13.3,expected to stay within ±13%,narrow uncertainty
+marketing manager,FR,ok,1221,Marketing,-43.9,-19.9,consistent fall,1.0,,-17.1..20.6,expected to stay within ±21%,wide uncertainty,-21.8..27.9,expected to stay within ±28%,wide uncertainty
+marketing manager,GB,ok,1221,Marketing,-51.4,-8.4,no consistent tendency,0.0,,-17.6..21.3,expected to stay within ±21%,wide uncertainty,-22.4..28.9,expected to stay within ±29%,wide uncertainty
+marketing manager,US,ok,1221,Marketing,-22.6,1.9,no consistent tendency,0.0,,-8.7..9.5,expected to stay within ±10%,narrow uncertainty,-11.2..12.7,expected to stay within ±13%,narrow uncertainty
+marketing manager,ES,ok,1221,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+marketing manager,IE,ok,1221,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+marketing manager,IT,ok,1221,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+marketing manager,NL,ok,1221,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+digital marketing specialist,AU,ok,2431,Marketing,-3.8,-1.5,no consistent tendency,1.0,,-18.2..22.3,expected to stay within ±22%,wide uncertainty,-23.2..30.2,expected to stay within ±30%,wide uncertainty
+digital marketing specialist,CA,ok,2431,Marketing,-17.1,-3.4,no consistent tendency,0.0,,-15.4..18.2,expected to stay within ±18%,wide uncertainty,-19.7..24.6,expected to stay within ±25%,wide uncertainty
+digital marketing specialist,DE,ok,2431,Marketing,-36.8,-5.9,no consistent tendency,0.0,,-9.1..10.0,expected to stay within ±10%,narrow uncertainty,-11.7..13.3,expected to stay within ±13%,narrow uncertainty
+digital marketing specialist,FR,ok,2431,Marketing,-43.9,-19.9,consistent fall,1.0,,-17.1..20.6,expected to stay within ±21%,wide uncertainty,-21.8..27.9,expected to stay within ±28%,wide uncertainty
+digital marketing specialist,GB,ok,2431,Marketing,-51.4,-8.4,no consistent tendency,0.0,,-17.6..21.3,expected to stay within ±21%,wide uncertainty,-22.4..28.9,expected to stay within ±29%,wide uncertainty
+digital marketing specialist,US,ok,2431,Marketing,-22.6,1.9,no consistent tendency,0.0,,-8.7..9.5,expected to stay within ±10%,narrow uncertainty,-11.2..12.7,expected to stay within ±13%,narrow uncertainty
+digital marketing specialist,ES,ok,2431,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+digital marketing specialist,IE,ok,2431,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+digital marketing specialist,IT,ok,2431,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+digital marketing specialist,NL,ok,2431,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+content writer,AU,ok,2641,Media & Communications,-23.3,-10.6,no consistent tendency,0.0,,-22.9..29.6,expected to stay within ±30%,wide uncertainty,-28.9..40.6,expected to stay within ±41%,wide uncertainty
+content writer,CA,ok,2641,Media & Communications,-41.3,-2.7,no consistent tendency,0.0,,-13.5..15.6,expected to stay within ±16%,narrow uncertainty,-17.4..21.0,expected to stay within ±21%,narrow uncertainty
+content writer,DE,ok,2641,Media & Communications,-36.7,-2.9,no consistent tendency,1.0,,-10.9..12.3,expected to stay within ±12%,narrow uncertainty,-14.1..16.4,expected to stay within ±16%,narrow uncertainty
+content writer,FR,ok,2641,Media & Communications,-44.9,-21.9,no consistent tendency,0.0,,-24.2..31.9,expected to stay within ±32%,wide uncertainty,-30.5..43.9,expected to stay within ±44%,wide uncertainty
+content writer,GB,ok,2641,Media & Communications,-54.0,-12.4,no consistent tendency,0.0,,-18.9..23.3,expected to stay within ±23%,wide uncertainty,-24.1..31.7,expected to stay within ±32%,wide uncertainty
+content writer,US,ok,2641,Media & Communications,-32.9,7.7,no consistent tendency,0.0,,-13.1..15.1,expected to stay within ±15%,narrow uncertainty,-16.9..20.3,expected to stay within ±20%,narrow uncertainty
+content writer,ES,ok,2641,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+content writer,IE,ok,2641,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+content writer,IT,ok,2641,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+content writer,NL,ok,2641,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+sales representative,AU,ok,3322,Sales,8.1,-11.7,consistent fall,0.0,,-12.7..14.6,expected to stay within ±15%,narrow uncertainty,-16.4..19.6,expected to stay within ±20%,narrow uncertainty
+sales representative,CA,ok,3322,Sales,-23.6,-0.1,no consistent tendency,0.0,,-11.9..13.5,expected to stay within ±14%,narrow uncertainty,-15.4..18.2,expected to stay within ±18%,narrow uncertainty
+sales representative,DE,ok,3322,Sales,-7.4,0.2,no consistent tendency,0.0,,-10.5..11.8,expected to stay within ±12%,narrow uncertainty,-13.6..15.7,expected to stay within ±16%,narrow uncertainty
+sales representative,FR,ok,3322,Sales,-32.5,-15.3,consistent fall,0.0,,-13.9..16.1,expected to stay within ±16%,narrow uncertainty,-17.8..21.7,expected to stay within ±22%,narrow uncertainty
+sales representative,GB,ok,3322,Sales,-47.6,-5.3,no consistent tendency,0.0,,-14.6..17.1,expected to stay within ±17%,wide uncertainty,-18.7..23.0,expected to stay within ±23%,wide uncertainty
+sales representative,US,ok,3322,Sales,-6.9,0.6,no consistent tendency,0.0,,-9.7..10.8,expected to stay within ±11%,narrow uncertainty,-12.6..14.4,expected to stay within ±14%,narrow uncertainty
+sales representative,ES,ok,3322,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+sales representative,IE,ok,3322,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+sales representative,IT,ok,3322,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+sales representative,NL,ok,3322,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+account manager,AU,ok,3322,Sales,8.1,-11.7,consistent fall,0.0,,-12.7..14.6,expected to stay within ±15%,narrow uncertainty,-16.4..19.6,expected to stay within ±20%,narrow uncertainty
+account manager,CA,ok,3322,Sales,-23.6,-0.1,no consistent tendency,0.0,,-11.9..13.5,expected to stay within ±14%,narrow uncertainty,-15.4..18.2,expected to stay within ±18%,narrow uncertainty
+account manager,DE,ok,3322,Sales,-7.4,0.2,no consistent tendency,0.0,,-10.5..11.8,expected to stay within ±12%,narrow uncertainty,-13.6..15.7,expected to stay within ±16%,narrow uncertainty
+account manager,FR,ok,3322,Sales,-32.5,-15.3,consistent fall,0.0,,-13.9..16.1,expected to stay within ±16%,narrow uncertainty,-17.8..21.7,expected to stay within ±22%,narrow uncertainty
+account manager,GB,ok,3322,Sales,-47.6,-5.3,no consistent tendency,0.0,,-14.6..17.1,expected to stay within ±17%,wide uncertainty,-18.7..23.0,expected to stay within ±23%,wide uncertainty
+account manager,US,ok,3322,Sales,-6.9,0.6,no consistent tendency,0.0,,-9.7..10.8,expected to stay within ±11%,narrow uncertainty,-12.6..14.4,expected to stay within ±14%,narrow uncertainty
+account manager,ES,ok,3322,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+account manager,IE,ok,3322,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+account manager,IT,ok,3322,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+account manager,NL,ok,3322,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+customer service representative,AU,ok,4222,Customer Service,34.3,-3.1,no consistent tendency,0.0,,-19.3..24.0,expected to stay within ±24%,wide uncertainty,-24.6..32.6,expected to stay within ±33%,wide uncertainty
+customer service representative,CA,ok,4222,Customer Service,-12.9,-0.2,no consistent tendency,0.0,,-10.8..12.2,expected to stay within ±12%,narrow uncertainty,-14.0..16.3,expected to stay within ±16%,narrow uncertainty
+customer service representative,DE,ok,4222,Customer Service,-31.4,-7.7,no consistent tendency,0.0,,-13.4..15.5,expected to stay within ±16%,narrow uncertainty,-17.2..20.8,expected to stay within ±21%,narrow uncertainty
+customer service representative,FR,ok,4222,Customer Service,-30.1,-3.3,no consistent tendency,0.0,,-18.1..22.1,expected to stay within ±22%,wide uncertainty,-23.1..30.0,expected to stay within ±30%,wide uncertainty
+customer service representative,GB,ok,4222,Customer Service,-58.3,-7.3,no consistent tendency,1.0,,-26.8..36.6,expected to stay within ±37%,wide uncertainty,-33.6..50.6,expected to stay within ±51%,wide uncertainty
+customer service representative,US,ok,4222,Customer Service,-12.6,-1.5,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+customer service representative,ES,ok,4222,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+customer service representative,IE,ok,4222,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+customer service representative,IT,ok,4222,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+customer service representative,NL,ok,4222,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+recruiter,AU,ok,3333,Human Resources,32.9,-0.5,no consistent tendency,0.0,,-16.9..20.3,expected to stay within ±20%,wide uncertainty,-21.5..27.4,expected to stay within ±27%,wide uncertainty
+recruiter,CA,ok,3333,Human Resources,3.3,4.5,no consistent tendency,0.0,,-10.7..12.0,expected to stay within ±12%,narrow uncertainty,-13.8..16.1,expected to stay within ±16%,narrow uncertainty
+recruiter,DE,ok,3333,Human Resources,-20.2,-9.2,no consistent tendency,0.0,,-11.6..13.1,expected to stay within ±13%,narrow uncertainty,-14.9..17.5,expected to stay within ±18%,narrow uncertainty
+recruiter,FR,ok,3333,Human Resources,-32.9,-20.8,no consistent tendency,0.0,,-20.7..26.0,expected to stay within ±26%,wide uncertainty,-26.2..35.5,expected to stay within ±36%,wide uncertainty
+recruiter,GB,ok,3333,Human Resources,-33.9,-8.8,no consistent tendency,2.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+recruiter,US,ok,3333,Human Resources,-0.7,7.7,consistent rise,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+recruiter,ES,ok,3333,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+recruiter,IE,ok,3333,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+recruiter,IT,ok,3333,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+recruiter,NL,ok,3333,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+HR manager,AU,ok,1212,Human Resources,32.9,-0.5,no consistent tendency,0.0,,-16.9..20.3,expected to stay within ±20%,wide uncertainty,-21.5..27.4,expected to stay within ±27%,wide uncertainty
+HR manager,CA,ok,1212,Human Resources,3.3,4.5,no consistent tendency,0.0,,-10.7..12.0,expected to stay within ±12%,narrow uncertainty,-13.8..16.1,expected to stay within ±16%,narrow uncertainty
+HR manager,DE,ok,1212,Human Resources,-20.2,-9.2,no consistent tendency,0.0,,-11.6..13.1,expected to stay within ±13%,narrow uncertainty,-14.9..17.5,expected to stay within ±18%,narrow uncertainty
+HR manager,FR,ok,1212,Human Resources,-32.9,-20.8,no consistent tendency,0.0,,-20.7..26.0,expected to stay within ±26%,wide uncertainty,-26.2..35.5,expected to stay within ±36%,wide uncertainty
+HR manager,GB,ok,1212,Human Resources,-33.9,-8.8,no consistent tendency,2.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+HR manager,US,ok,1212,Human Resources,-0.7,7.7,consistent rise,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+HR manager,ES,ok,1212,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+HR manager,IE,ok,1212,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+HR manager,IT,ok,1212,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+HR manager,NL,ok,1212,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+accountant,AU,ok,2411,Accounting,33.3,0.1,no consistent tendency,0.0,,-19.1..23.6,expected to stay within ±24%,wide uncertainty,-24.3..32.1,expected to stay within ±32%,wide uncertainty
+accountant,CA,ok,2411,Accounting,0.2,-0.6,no consistent tendency,0.0,,-13.2..15.2,expected to stay within ±15%,narrow uncertainty,-16.9..20.4,expected to stay within ±20%,narrow uncertainty
+accountant,DE,ok,2411,Accounting,23.2,-3.3,no consistent tendency,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+accountant,FR,ok,2411,Accounting,-37.5,-6.5,no consistent tendency,0.0,,-10.4..11.6,expected to stay within ±12%,narrow uncertainty,-13.4..15.5,expected to stay within ±16%,narrow uncertainty
+accountant,GB,ok,2411,Accounting,-36.5,-8.3,no consistent tendency,0.0,,-9.2..10.2,expected to stay within ±10%,narrow uncertainty,-12.0..13.6,expected to stay within ±14%,narrow uncertainty
+accountant,US,ok,2411,Accounting,,11.4,no consistent tendency,,series break,-26.4..35.9,expected to stay within ±36%,wide uncertainty,-33.1..49.6,expected to stay within ±50%,wide uncertainty
+accountant,ES,ok,2411,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+accountant,IE,ok,2411,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+accountant,IT,ok,2411,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+accountant,NL,ok,2411,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+financial analyst,AU,ok,2413,Banking & Finance,11.3,-9.9,no consistent tendency,1.0,,-16.8..20.1,expected to stay within ±20%,wide uncertainty,-21.4..27.2,expected to stay within ±27%,wide uncertainty
+financial analyst,CA,ok,2413,Banking & Finance,,10.4,no consistent tendency,,series break,-22.6..29.2,expected to stay within ±29%,wide uncertainty,-28.6..40.1,expected to stay within ±40%,wide uncertainty
+financial analyst,DE,ok,2413,Banking & Finance,3.5,7.0,no consistent tendency,0.0,,-13.9..16.1,expected to stay within ±16%,narrow uncertainty,-17.8..21.7,expected to stay within ±22%,narrow uncertainty
+financial analyst,FR,ok,2413,Banking & Finance,-17.3,-5.9,no consistent tendency,0.0,,-19.0..23.4,expected to stay within ±23%,wide uncertainty,-24.1..31.8,expected to stay within ±32%,wide uncertainty
+financial analyst,GB,ok,2413,Banking & Finance,-17.5,-3.3,no consistent tendency,0.0,,-13.5..15.6,expected to stay within ±16%,narrow uncertainty,-17.3..21.0,expected to stay within ±21%,narrow uncertainty
+financial analyst,US,ok,2413,Banking & Finance,8.0,4.7,no consistent tendency,0.0,,-10.0..11.1,expected to stay within ±11%,narrow uncertainty,-13.0..14.9,expected to stay within ±15%,narrow uncertainty
+financial analyst,ES,ok,2413,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+financial analyst,IE,ok,2413,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+financial analyst,IT,ok,2413,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+financial analyst,NL,ok,2413,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+bookkeeper,AU,ok,3313,Accounting,33.3,0.1,no consistent tendency,0.0,,-19.1..23.6,expected to stay within ±24%,wide uncertainty,-24.3..32.1,expected to stay within ±32%,wide uncertainty
+bookkeeper,CA,ok,3313,Accounting,0.2,-0.6,no consistent tendency,0.0,,-13.2..15.2,expected to stay within ±15%,narrow uncertainty,-16.9..20.4,expected to stay within ±20%,narrow uncertainty
+bookkeeper,DE,ok,3313,Accounting,23.2,-3.3,no consistent tendency,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+bookkeeper,FR,ok,3313,Accounting,-37.5,-6.5,no consistent tendency,0.0,,-10.4..11.6,expected to stay within ±12%,narrow uncertainty,-13.4..15.5,expected to stay within ±16%,narrow uncertainty
+bookkeeper,GB,ok,3313,Accounting,-36.5,-8.3,no consistent tendency,0.0,,-9.2..10.2,expected to stay within ±10%,narrow uncertainty,-12.0..13.6,expected to stay within ±14%,narrow uncertainty
+bookkeeper,US,ok,3313,Accounting,,11.4,no consistent tendency,,series break,-26.4..35.9,expected to stay within ±36%,wide uncertainty,-33.1..49.6,expected to stay within ±50%,wide uncertainty
+bookkeeper,ES,ok,3313,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+bookkeeper,IE,ok,3313,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+bookkeeper,IT,ok,3313,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+bookkeeper,NL,ok,3313,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+auditor,AU,ok,2411,Accounting,33.3,0.1,no consistent tendency,0.0,,-19.1..23.6,expected to stay within ±24%,wide uncertainty,-24.3..32.1,expected to stay within ±32%,wide uncertainty
+auditor,CA,ok,2411,Accounting,0.2,-0.6,no consistent tendency,0.0,,-13.2..15.2,expected to stay within ±15%,narrow uncertainty,-16.9..20.4,expected to stay within ±20%,narrow uncertainty
+auditor,DE,ok,2411,Accounting,23.2,-3.3,no consistent tendency,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+auditor,FR,ok,2411,Accounting,-37.5,-6.5,no consistent tendency,0.0,,-10.4..11.6,expected to stay within ±12%,narrow uncertainty,-13.4..15.5,expected to stay within ±16%,narrow uncertainty
+auditor,GB,ok,2411,Accounting,-36.5,-8.3,no consistent tendency,0.0,,-9.2..10.2,expected to stay within ±10%,narrow uncertainty,-12.0..13.6,expected to stay within ±14%,narrow uncertainty
+auditor,US,ok,2411,Accounting,,11.4,no consistent tendency,,series break,-26.4..35.9,expected to stay within ±36%,wide uncertainty,-33.1..49.6,expected to stay within ±50%,wide uncertainty
+auditor,ES,ok,2411,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+auditor,IE,ok,2411,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+auditor,IT,ok,2411,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+auditor,NL,ok,2411,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+lawyer,AU,ok,2611,Legal,17.5,-1.3,no consistent tendency,0.0,,-12.6..14.4,expected to stay within ±14%,narrow uncertainty,-16.2..19.3,expected to stay within ±19%,narrow uncertainty
+lawyer,CA,ok,2611,Legal,10.1,-0.4,no consistent tendency,0.0,,-15.6..18.5,expected to stay within ±18%,wide uncertainty,-20.0..24.9,expected to stay within ±25%,wide uncertainty
+lawyer,DE,ok,2611,Legal,-3.7,9.2,consistent rise,0.0,,-9.9..11.0,expected to stay within ±11%,narrow uncertainty,-12.8..14.7,expected to stay within ±15%,narrow uncertainty
+lawyer,FR,ok,2611,Legal,-25.3,-15.4,no consistent tendency,0.0,,-11.6..13.1,expected to stay within ±13%,narrow uncertainty,-14.9..17.5,expected to stay within ±18%,narrow uncertainty
+lawyer,GB,ok,2611,Legal,-6.1,9.5,no consistent tendency,0.0,,-19.3..24.0,expected to stay within ±24%,wide uncertainty,-24.6..32.6,expected to stay within ±33%,wide uncertainty
+lawyer,US,ok,2611,Legal,25.3,6.4,no consistent tendency,0.0,,-7.8..8.4,expected to stay within ±8%,narrow uncertainty,-10.1..11.2,expected to stay within ±11%,narrow uncertainty
+lawyer,ES,ok,2611,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+lawyer,IE,ok,2611,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+lawyer,IT,ok,2611,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+lawyer,NL,ok,2611,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+paralegal,AU,ok,3411,Legal,17.5,-1.3,no consistent tendency,0.0,,-12.6..14.4,expected to stay within ±14%,narrow uncertainty,-16.2..19.3,expected to stay within ±19%,narrow uncertainty
+paralegal,CA,ok,3411,Legal,10.1,-0.4,no consistent tendency,0.0,,-15.6..18.5,expected to stay within ±18%,wide uncertainty,-20.0..24.9,expected to stay within ±25%,wide uncertainty
+paralegal,DE,ok,3411,Legal,-3.7,9.2,consistent rise,0.0,,-9.9..11.0,expected to stay within ±11%,narrow uncertainty,-12.8..14.7,expected to stay within ±15%,narrow uncertainty
+paralegal,FR,ok,3411,Legal,-25.3,-15.4,no consistent tendency,0.0,,-11.6..13.1,expected to stay within ±13%,narrow uncertainty,-14.9..17.5,expected to stay within ±18%,narrow uncertainty
+paralegal,GB,ok,3411,Legal,-6.1,9.5,no consistent tendency,0.0,,-19.3..24.0,expected to stay within ±24%,wide uncertainty,-24.6..32.6,expected to stay within ±33%,wide uncertainty
+paralegal,US,ok,3411,Legal,25.3,6.4,no consistent tendency,0.0,,-7.8..8.4,expected to stay within ±8%,narrow uncertainty,-10.1..11.2,expected to stay within ±11%,narrow uncertainty
+paralegal,ES,ok,3411,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+paralegal,IE,ok,3411,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+paralegal,IT,ok,3411,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+paralegal,NL,ok,3411,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+registered nurse,AU,ok,2221,Nursing,,-9.2,no consistent tendency,0.0,series break,-22.9..29.7,expected to stay within ±30%,wide uncertainty,-28.9..40.7,expected to stay within ±41%,wide uncertainty
+registered nurse,CA,ok,2221,Nursing,11.9,-5.5,no consistent tendency,0.0,,-8.6..9.4,expected to stay within ±9%,narrow uncertainty,-11.1..12.5,expected to stay within ±12%,narrow uncertainty
+registered nurse,DE,ok,2221,Nursing,37.0,-12.5,consistent fall,0.0,,-8.6..9.4,expected to stay within ±9%,narrow uncertainty,-11.1..12.5,expected to stay within ±12%,narrow uncertainty
+registered nurse,FR,ok,2221,Nursing,104.3,-1.1,no consistent tendency,0.0,,-17.8..21.7,expected to stay within ±22%,wide uncertainty,-22.7..29.4,expected to stay within ±29%,wide uncertainty
+registered nurse,GB,ok,2221,Nursing,,7.9,no consistent tendency,,series break,-14.6..17.2,expected to stay within ±17%,wide uncertainty,-18.8..23.1,expected to stay within ±23%,wide uncertainty
+registered nurse,US,ok,2221,Nursing,11.1,9.1,no consistent tendency,1.0,,-9.1..10.0,expected to stay within ±10%,narrow uncertainty,-11.8..13.3,expected to stay within ±13%,narrow uncertainty
+registered nurse,ES,ok,2221,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+registered nurse,IE,ok,2221,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+registered nurse,IT,ok,2221,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+registered nurse,NL,ok,2221,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+physician,AU,ok,2211,Physicians & Surgeons,13.6,-23.2,no consistent tendency,0.0,,-26.6..36.2,expected to stay within ±36%,wide uncertainty,-33.3..50.0,expected to stay within ±50%,wide uncertainty
+physician,CA,ok,2211,Physicians & Surgeons,68.3,-1.2,no consistent tendency,0.0,,-14.3..16.7,expected to stay within ±17%,narrow uncertainty,-18.4..22.5,expected to stay within ±22%,narrow uncertainty
+physician,DE,ok,2211,ALL,4.7,-3.4,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+physician,FR,ok,2211,Physicians & Surgeons,75.0,-2.0,no consistent tendency,0.0,,-15.7..18.6,expected to stay within ±19%,wide uncertainty,-20.0..25.1,expected to stay within ±25%,wide uncertainty
+physician,GB,ok,2211,Physicians & Surgeons,-40.9,-15.5,no consistent tendency,0.0,,-21.6..27.6,expected to stay within ±28%,wide uncertainty,-27.4..37.7,expected to stay within ±38%,wide uncertainty
+physician,US,ok,2211,Physicians & Surgeons,96.6,9.1,no consistent tendency,0.0,,-10.0..11.1,expected to stay within ±11%,narrow uncertainty,-12.9..14.8,expected to stay within ±15%,narrow uncertainty
+physician,ES,ok,2211,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+physician,IE,ok,2211,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+physician,IT,ok,2211,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+physician,NL,ok,2211,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+pharmacist,AU,ok,2262,Pharmacy,,-45.3,no consistent tendency,,series break,-48.5..94.1,expected to stay within ±94%,wide uncertainty,-58.2..138.9,expected to stay within ±139%,wide uncertainty
+pharmacist,CA,ok,2262,Pharmacy,87.3,27.6,no consistent tendency,0.0,,-25.7..34.6,expected to stay within ±35%,wide uncertainty,-32.3..47.7,expected to stay within ±48%,wide uncertainty
+pharmacist,DE,ok,2262,Pharmacy,12.1,-7.2,no consistent tendency,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+pharmacist,FR,ok,2262,Pharmacy,-1.9,-6.4,no consistent tendency,0.0,,-16.8..20.1,expected to stay within ±20%,wide uncertainty,-21.4..27.2,expected to stay within ±27%,wide uncertainty
+pharmacist,GB,ok,2262,Pharmacy,-51.1,-10.9,no consistent tendency,0.0,,-19.0..23.4,expected to stay within ±23%,wide uncertainty,-24.1..31.8,expected to stay within ±32%,wide uncertainty
+pharmacist,US,ok,2262,Pharmacy,24.1,-6.2,no consistent tendency,0.0,,-15.8..18.8,expected to stay within ±19%,wide uncertainty,-20.3..25.4,expected to stay within ±25%,wide uncertainty
+pharmacist,ES,ok,2262,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+pharmacist,IE,ok,2262,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+pharmacist,IT,ok,2262,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+pharmacist,NL,ok,2262,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+physiotherapist,AU,ok,2264,Therapy,83.5,-8.1,no consistent tendency,0.0,,-18.9..23.3,expected to stay within ±23%,wide uncertainty,-24.0..31.6,expected to stay within ±32%,wide uncertainty
+physiotherapist,CA,ok,2264,Therapy,19.5,0.8,no consistent tendency,0.0,,-16.0..19.0,expected to stay within ±19%,wide uncertainty,-20.4..25.7,expected to stay within ±26%,wide uncertainty
+physiotherapist,DE,ok,2264,Therapy,87.8,1.8,no consistent tendency,0.0,,-8.7..9.5,expected to stay within ±10%,narrow uncertainty,-11.2..12.6,expected to stay within ±13%,narrow uncertainty
+physiotherapist,FR,ok,2264,ALL,-10.8,-6.9,consistent fall,0.0,,-12.4..14.1,expected to stay within ±14%,narrow uncertainty,-15.9..18.9,expected to stay within ±19%,narrow uncertainty
+physiotherapist,GB,ok,2264,Therapy,-36.8,11.5,no consistent tendency,2.0,,-19.9..24.8,expected to stay within ±25%,wide uncertainty,-25.2..33.7,expected to stay within ±34%,wide uncertainty
+physiotherapist,US,ok,2264,Therapy,92.2,15.5,consistent rise,0.0,,-13.8..16.0,expected to stay within ±16%,narrow uncertainty,-17.7..21.5,expected to stay within ±22%,narrow uncertainty
+physiotherapist,ES,ok,2264,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+physiotherapist,IE,ok,2264,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+physiotherapist,IT,ok,2264,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+physiotherapist,NL,ok,2264,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+dental assistant,AU,ok,3251,Dental,123.2,-10.9,no consistent tendency,0.0,,-31.3..45.6,expected to stay within ±46%,wide uncertainty,-39.0..63.8,expected to stay within ±64%,wide uncertainty
+dental assistant,CA,ok,3251,Dental,26.6,-14.5,no consistent tendency,0.0,,-23.8..31.2,expected to stay within ±31%,wide uncertainty,-30.0..42.8,expected to stay within ±43%,wide uncertainty
+dental assistant,DE,ok,3251,Dental,165.2,14.2,no consistent tendency,0.0,,-16.1..19.2,expected to stay within ±19%,wide uncertainty,-20.6..25.9,expected to stay within ±26%,wide uncertainty
+dental assistant,FR,ok,3251,ALL,-10.8,-6.9,consistent fall,0.0,,-12.4..14.1,expected to stay within ±14%,narrow uncertainty,-15.9..18.9,expected to stay within ±19%,narrow uncertainty
+dental assistant,GB,ok,3251,Dental,-10.5,-4.0,no consistent tendency,0.0,,-24.6..32.7,expected to stay within ±33%,wide uncertainty,-31.0..45.0,expected to stay within ±45%,wide uncertainty
+dental assistant,US,ok,3251,Dental,19.4,4.4,no consistent tendency,0.0,,-17.9..21.9,expected to stay within ±22%,wide uncertainty,-22.9..29.6,expected to stay within ±30%,wide uncertainty
+dental assistant,ES,ok,3251,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+dental assistant,IE,ok,3251,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+dental assistant,IT,ok,3251,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+dental assistant,NL,ok,3251,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+medical assistant,AU,ok,3256,Medical Technician,48.0,-17.6,no consistent tendency,0.0,,-27.8..38.5,expected to stay within ±38%,wide uncertainty,-34.8..53.4,expected to stay within ±53%,wide uncertainty
+medical assistant,CA,ok,3256,Medical Technician,45.7,-0.5,no consistent tendency,0.0,,-12.2..13.8,expected to stay within ±14%,narrow uncertainty,-15.6..18.6,expected to stay within ±19%,narrow uncertainty
+medical assistant,DE,ok,3256,Medical Technician,19.5,-8.5,no consistent tendency,0.0,,-14.4..16.8,expected to stay within ±17%,narrow uncertainty,-18.5..22.7,expected to stay within ±23%,narrow uncertainty
+medical assistant,FR,ok,3256,Nursing,104.3,-1.1,no consistent tendency,0.0,,-17.8..21.7,expected to stay within ±22%,wide uncertainty,-22.7..29.4,expected to stay within ±29%,wide uncertainty
+medical assistant,GB,ok,3256,Medical Technician,,-0.4,no consistent tendency,0.0,series break,-15.7..18.7,expected to stay within ±19%,wide uncertainty,-20.1..25.2,expected to stay within ±25%,wide uncertainty
+medical assistant,US,ok,3256,Medical Technician,25.0,4.4,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+medical assistant,ES,ok,3256,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+medical assistant,IE,ok,3256,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+medical assistant,IT,ok,3256,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+medical assistant,NL,ok,3256,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+caregiver,AU,ok,5322,Personal Care & Home Health,132.0,7.4,no consistent tendency,0.0,,-18.8..23.1,expected to stay within ±23%,wide uncertainty,-23.9..31.4,expected to stay within ±31%,wide uncertainty
+caregiver,CA,ok,5322,Personal Care & Home Health,-9.3,6.5,no consistent tendency,0.0,,-11.3..12.8,expected to stay within ±13%,narrow uncertainty,-14.6..17.1,expected to stay within ±17%,narrow uncertainty
+caregiver,DE,ok,5322,ALL,4.7,-3.4,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+caregiver,FR,ok,5322,ALL,-10.8,-6.9,consistent fall,0.0,,-12.4..14.1,expected to stay within ±14%,narrow uncertainty,-15.9..18.9,expected to stay within ±19%,narrow uncertainty
+caregiver,GB,ok,5322,Personal Care & Home Health,-37.9,0.5,no consistent tendency,0.0,,-9.4..10.4,expected to stay within ±10%,narrow uncertainty,-12.2..13.9,expected to stay within ±14%,narrow uncertainty
+caregiver,US,ok,5322,Personal Care & Home Health,60.0,18.9,consistent rise,0.0,,-14.7..17.2,expected to stay within ±17%,wide uncertainty,-18.8..23.2,expected to stay within ±23%,wide uncertainty
+caregiver,ES,ok,5322,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+caregiver,IE,ok,5322,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+caregiver,IT,ok,5322,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+caregiver,NL,ok,5322,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+teacher,AU,ok,2330,ALL,52.1,-0.3,no consistent tendency,0.0,,-14.7..17.3,expected to stay within ±17%,wide uncertainty,-18.9..23.3,expected to stay within ±23%,wide uncertainty
+teacher,CA,ok,2330,Education & Instruction,15.2,-6.0,no consistent tendency,0.0,,-16.1..19.1,expected to stay within ±19%,wide uncertainty,-20.5..25.9,expected to stay within ±26%,wide uncertainty
+teacher,DE,ok,2330,Education & Instruction,25.2,-5.4,no consistent tendency,0.0,,-12.5..14.3,expected to stay within ±14%,narrow uncertainty,-16.1..19.2,expected to stay within ±19%,narrow uncertainty
+teacher,FR,ok,2330,Education & Instruction,-25.5,-7.7,no consistent tendency,0.0,,-30.0..42.8,expected to stay within ±43%,wide uncertainty,-37.4..59.7,expected to stay within ±60%,wide uncertainty
+teacher,GB,ok,2330,Education & Instruction,13.9,-13.8,no consistent tendency,0.0,,-21.6..27.5,expected to stay within ±28%,wide uncertainty,-27.3..37.6,expected to stay within ±38%,wide uncertainty
+teacher,US,ok,2330,Education & Instruction,7.9,-10.6,consistent fall,1.0,,-8.6..9.4,expected to stay within ±9%,narrow uncertainty,-11.1..12.5,expected to stay within ±12%,narrow uncertainty
+teacher,ES,ok,2330,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+teacher,IE,ok,2330,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+teacher,IT,ok,2330,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+teacher,NL,ok,2330,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+childcare worker,AU,ok,5311,Childcare,15.7,-8.2,no consistent tendency,0.0,,-32.1..47.3,expected to stay within ±47%,wide uncertainty,-39.9..66.3,expected to stay within ±66%,wide uncertainty
+childcare worker,CA,ok,5311,Childcare,-6.5,12.7,no consistent tendency,0.0,,-31.5..46.0,expected to stay within ±46%,wide uncertainty,-39.1..64.3,expected to stay within ±64%,wide uncertainty
+childcare worker,DE,ok,5311,Childcare,4.5,-4.0,no consistent tendency,0.0,,-17.9..21.8,expected to stay within ±22%,wide uncertainty,-22.8..29.5,expected to stay within ±30%,wide uncertainty
+childcare worker,FR,ok,5311,Childcare,-12.9,1.3,no consistent tendency,1.0,,-30.1..43.1,expected to stay within ±43%,wide uncertainty,-37.5..60.1,expected to stay within ±60%,wide uncertainty
+childcare worker,GB,ok,5311,Childcare,,-12.7,no consistent tendency,0.0,series break,-24.4..32.3,expected to stay within ±32%,wide uncertainty,-30.7..44.4,expected to stay within ±44%,wide uncertainty
+childcare worker,US,ok,5311,Childcare,-13.7,-4.8,no consistent tendency,0.0,,-14.3..16.7,expected to stay within ±17%,narrow uncertainty,-18.3..22.4,expected to stay within ±22%,narrow uncertainty
+childcare worker,ES,ok,5311,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+childcare worker,IE,ok,5311,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+childcare worker,IT,ok,5311,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+childcare worker,NL,ok,5311,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+electrical engineer,AU,ok,2151,Electrical Engineering,60.8,8.0,no consistent tendency,2.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+electrical engineer,CA,ok,2151,Electrical Engineering,76.2,19.6,consistent rise,0.0,,-11.2..12.6,expected to stay within ±13%,narrow uncertainty,-14.5..16.9,expected to stay within ±17%,narrow uncertainty
+electrical engineer,DE,ok,2151,Electrical Engineering,13.8,6.1,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+electrical engineer,FR,ok,2151,ALL,-10.8,-6.9,consistent fall,0.0,,-12.4..14.1,expected to stay within ±14%,narrow uncertainty,-15.9..18.9,expected to stay within ±19%,narrow uncertainty
+electrical engineer,GB,ok,2151,Electrical Engineering,23.2,8.6,no consistent tendency,2.0,,-13.1..15.1,expected to stay within ±15%,narrow uncertainty,-16.9..20.3,expected to stay within ±20%,narrow uncertainty
+electrical engineer,US,ok,2151,Electrical Engineering,55.2,18.8,consistent rise,0.0,,-8.5..9.3,expected to stay within ±9%,narrow uncertainty,-11.0..12.4,expected to stay within ±12%,narrow uncertainty
+electrical engineer,ES,ok,2151,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+electrical engineer,IE,ok,2151,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+electrical engineer,IT,ok,2151,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+electrical engineer,NL,ok,2151,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+mechanical engineer,AU,ok,2144,Industrial Engineering,82.1,8.6,no consistent tendency,0.0,,-22.8..29.5,expected to stay within ±30%,wide uncertainty,-28.8..40.5,expected to stay within ±40%,wide uncertainty
+mechanical engineer,CA,ok,2144,Mechanical Engineering,54.2,21.6,consistent rise,0.0,,-15.5..18.4,expected to stay within ±18%,wide uncertainty,-19.9..24.8,expected to stay within ±25%,wide uncertainty
+mechanical engineer,DE,ok,2144,Mechanical Engineering,5.5,9.5,no consistent tendency,0.0,,-9.8..10.9,expected to stay within ±11%,narrow uncertainty,-12.7..14.5,expected to stay within ±14%,narrow uncertainty
+mechanical engineer,FR,ok,2144,Industrial Engineering,-27.1,-0.2,no consistent tendency,1.0,,-11.7..13.2,expected to stay within ±13%,narrow uncertainty,-15.0..17.7,expected to stay within ±18%,narrow uncertainty
+mechanical engineer,GB,ok,2144,Mechanical Engineering,25.7,11.4,consistent rise,0.0,,-12.3..14.0,expected to stay within ±14%,narrow uncertainty,-15.8..18.8,expected to stay within ±19%,narrow uncertainty
+mechanical engineer,US,ok,2144,Mechanical Engineering,71.9,19.0,consistent rise,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+mechanical engineer,ES,ok,2144,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+mechanical engineer,IE,ok,2144,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+mechanical engineer,IT,ok,2144,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+mechanical engineer,NL,ok,2144,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+civil engineer,AU,ok,2142,Civil Engineering,57.3,0.4,no consistent tendency,0.0,,-18.0..21.9,expected to stay within ±22%,wide uncertainty,-22.9..29.7,expected to stay within ±30%,wide uncertainty
+civil engineer,CA,ok,2142,Civil Engineering,91.1,26.0,consistent rise,1.0,,-16.2..19.3,expected to stay within ±19%,wide uncertainty,-20.7..26.1,expected to stay within ±26%,wide uncertainty
+civil engineer,DE,ok,2142,Civil Engineering,16.1,3.7,no consistent tendency,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+civil engineer,FR,ok,2142,ALL,-10.8,-6.9,consistent fall,0.0,,-12.4..14.1,expected to stay within ±14%,narrow uncertainty,-15.9..18.9,expected to stay within ±19%,narrow uncertainty
+civil engineer,GB,ok,2142,Civil Engineering,51.4,45.5,consistent rise,0.0,,-21.9..28.1,expected to stay within ±28%,wide uncertainty,-27.7..38.4,expected to stay within ±38%,wide uncertainty
+civil engineer,US,ok,2142,Civil Engineering,61.5,15.0,consistent rise,1.0,,-11.7..13.2,expected to stay within ±13%,narrow uncertainty,-15.0..17.7,expected to stay within ±18%,narrow uncertainty
+civil engineer,ES,ok,2142,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+civil engineer,IE,ok,2142,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+civil engineer,IT,ok,2142,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+civil engineer,NL,ok,2142,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+architect,AU,ok,2161,Architecture,18.5,-7.2,no consistent tendency,0.0,,-23.9..31.5,expected to stay within ±32%,wide uncertainty,-30.2..43.3,expected to stay within ±43%,wide uncertainty
+architect,CA,ok,2161,Architecture,1.3,16.6,no consistent tendency,0.0,,-17.6..21.3,expected to stay within ±21%,wide uncertainty,-22.4..28.9,expected to stay within ±29%,wide uncertainty
+architect,DE,ok,2161,Architecture,-22.4,5.3,no consistent tendency,0.0,,-8.8..9.6,expected to stay within ±10%,narrow uncertainty,-11.4..12.8,expected to stay within ±13%,narrow uncertainty
+architect,FR,ok,2161,ALL,-10.8,-6.9,consistent fall,0.0,,-12.4..14.1,expected to stay within ±14%,narrow uncertainty,-15.9..18.9,expected to stay within ±19%,narrow uncertainty
+architect,GB,ok,2161,Architecture,-23.9,1.5,no consistent tendency,1.0,,-15.6..18.4,expected to stay within ±18%,wide uncertainty,-19.9..24.9,expected to stay within ±25%,wide uncertainty
+architect,US,ok,2161,Architecture,-8.0,2.2,no consistent tendency,0.0,,-11.0..12.3,expected to stay within ±12%,narrow uncertainty,-14.2..16.5,expected to stay within ±16%,narrow uncertainty
+architect,ES,ok,2161,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+architect,IE,ok,2161,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+architect,IT,ok,2161,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+architect,NL,ok,2161,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+electrician,AU,ok,7411,Construction,69.8,-0.0,no consistent tendency,0.0,,-21.4..27.3,expected to stay within ±27%,wide uncertainty,-27.1..37.3,expected to stay within ±37%,wide uncertainty
+electrician,CA,ok,7411,Construction,6.6,10.4,no consistent tendency,0.0,,-22.6..29.2,expected to stay within ±29%,wide uncertainty,-28.6..40.0,expected to stay within ±40%,wide uncertainty
+electrician,DE,ok,7411,Construction,63.4,7.0,no consistent tendency,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+electrician,FR,ok,7411,Construction,-36.0,-11.2,no consistent tendency,1.0,,-14.3..16.7,expected to stay within ±17%,narrow uncertainty,-18.4..22.5,expected to stay within ±22%,narrow uncertainty
+electrician,GB,ok,7411,Construction,-27.5,-11.4,no consistent tendency,0.0,,-22.8..29.5,expected to stay within ±30%,wide uncertainty,-28.8..40.5,expected to stay within ±40%,wide uncertainty
+electrician,US,ok,7411,Construction,29.6,8.3,no consistent tendency,1.0,,-15.5..18.4,expected to stay within ±18%,wide uncertainty,-19.9..24.8,expected to stay within ±25%,wide uncertainty
+electrician,ES,ok,7411,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+electrician,IE,ok,7411,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+electrician,IT,ok,7411,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+electrician,NL,ok,7411,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+plumber,AU,ok,7126,Installation & Maintenance,72.2,-2.9,no consistent tendency,0.0,,-14.3..16.7,expected to stay within ±17%,narrow uncertainty,-18.4..22.5,expected to stay within ±22%,narrow uncertainty
+plumber,CA,ok,7126,Installation & Maintenance,10.6,7.9,consistent rise,0.0,,-14.7..17.2,expected to stay within ±17%,wide uncertainty,-18.8..23.2,expected to stay within ±23%,wide uncertainty
+plumber,DE,ok,7126,Installation & Maintenance,34.0,8.4,no consistent tendency,0.0,,-8.9..9.7,expected to stay within ±10%,narrow uncertainty,-11.5..13.0,expected to stay within ±13%,narrow uncertainty
+plumber,FR,ok,7126,Installation & Maintenance,-12.1,-9.1,no consistent tendency,2.0,,-12.3..14.0,expected to stay within ±14%,narrow uncertainty,-15.8..18.7,expected to stay within ±19%,narrow uncertainty
+plumber,GB,ok,7126,Installation & Maintenance,-8.9,0.8,no consistent tendency,1.0,,-18.2..22.2,expected to stay within ±22%,wide uncertainty,-23.2..30.2,expected to stay within ±30%,wide uncertainty
+plumber,US,ok,7126,Installation & Maintenance,18.2,4.3,no consistent tendency,3.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+plumber,ES,ok,7126,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+plumber,IE,ok,7126,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+plumber,IT,ok,7126,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+plumber,NL,ok,7126,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+welder,AU,ok,7212,Production & Manufacturing,65.4,8.7,no consistent tendency,0.0,,-26.3..35.7,expected to stay within ±36%,wide uncertainty,-33.0..49.3,expected to stay within ±49%,wide uncertainty
+welder,CA,ok,7212,Production & Manufacturing,5.3,12.4,no consistent tendency,0.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+welder,DE,ok,7212,Production & Manufacturing,35.4,3.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+welder,FR,ok,7212,Production & Manufacturing,-10.3,-12.2,consistent fall,1.0,,-11.3..12.7,expected to stay within ±13%,narrow uncertainty,-14.6..17.0,expected to stay within ±17%,narrow uncertainty
+welder,GB,ok,7212,Production & Manufacturing,-7.9,6.0,no consistent tendency,0.0,,-18.5..22.7,expected to stay within ±23%,wide uncertainty,-23.5..30.8,expected to stay within ±31%,wide uncertainty
+welder,US,ok,7212,Production & Manufacturing,27.0,10.1,consistent rise,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+welder,ES,ok,7212,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+welder,IE,ok,7212,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+welder,IT,ok,7212,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+welder,NL,ok,7212,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+construction worker,AU,ok,9313,Construction,69.8,-0.0,no consistent tendency,0.0,,-21.4..27.3,expected to stay within ±27%,wide uncertainty,-27.1..37.3,expected to stay within ±37%,wide uncertainty
+construction worker,CA,ok,9313,Construction,6.6,10.4,no consistent tendency,0.0,,-22.6..29.2,expected to stay within ±29%,wide uncertainty,-28.6..40.0,expected to stay within ±40%,wide uncertainty
+construction worker,DE,ok,9313,Construction,63.4,7.0,no consistent tendency,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+construction worker,FR,ok,9313,Construction,-36.0,-11.2,no consistent tendency,1.0,,-14.3..16.7,expected to stay within ±17%,narrow uncertainty,-18.4..22.5,expected to stay within ±22%,narrow uncertainty
+construction worker,GB,ok,9313,Construction,-27.5,-11.4,no consistent tendency,0.0,,-22.8..29.5,expected to stay within ±30%,wide uncertainty,-28.8..40.5,expected to stay within ±40%,wide uncertainty
+construction worker,US,ok,9313,Construction,29.6,8.3,no consistent tendency,1.0,,-15.5..18.4,expected to stay within ±18%,wide uncertainty,-19.9..24.8,expected to stay within ±25%,wide uncertainty
+construction worker,ES,ok,9313,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+construction worker,IE,ok,9313,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+construction worker,IT,ok,9313,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+construction worker,NL,ok,9313,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+machine operator,AU,ok,8189,Production & Manufacturing,65.4,8.7,no consistent tendency,0.0,,-26.3..35.7,expected to stay within ±36%,wide uncertainty,-33.0..49.3,expected to stay within ±49%,wide uncertainty
+machine operator,CA,ok,8189,Production & Manufacturing,5.3,12.4,no consistent tendency,0.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+machine operator,DE,ok,8189,Production & Manufacturing,35.4,3.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+machine operator,FR,ok,8189,Production & Manufacturing,-10.3,-12.2,consistent fall,1.0,,-11.3..12.7,expected to stay within ±13%,narrow uncertainty,-14.6..17.0,expected to stay within ±17%,narrow uncertainty
+machine operator,GB,ok,8189,Production & Manufacturing,-7.9,6.0,no consistent tendency,0.0,,-18.5..22.7,expected to stay within ±23%,wide uncertainty,-23.5..30.8,expected to stay within ±31%,wide uncertainty
+machine operator,US,ok,8189,Production & Manufacturing,27.0,10.1,consistent rise,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+machine operator,ES,ok,8189,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+machine operator,IE,ok,8189,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+machine operator,IT,ok,8189,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+machine operator,NL,ok,8189,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+warehouse worker,AU,ok,9333,Loading & Stocking,183.5,-0.1,no consistent tendency,0.0,,-23.8..31.2,expected to stay within ±31%,wide uncertainty,-30.0..42.8,expected to stay within ±43%,wide uncertainty
+warehouse worker,CA,ok,9333,ALL,5.6,5.2,no consistent tendency,0.0,,-11.7..13.2,expected to stay within ±13%,narrow uncertainty,-15.1..17.7,expected to stay within ±18%,narrow uncertainty
+warehouse worker,DE,ok,9333,Loading & Stocking,24.6,-0.5,no consistent tendency,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+warehouse worker,FR,ok,9333,Loading & Stocking,-9.2,-2.0,no consistent tendency,0.0,,-11.6..13.2,expected to stay within ±13%,narrow uncertainty,-15.0..17.6,expected to stay within ±18%,narrow uncertainty
+warehouse worker,GB,ok,9333,Loading & Stocking,,28.3,no consistent tendency,,series break,-27.8..38.6,expected to stay within ±39%,wide uncertainty,-34.9..53.5,expected to stay within ±54%,wide uncertainty
+warehouse worker,US,ok,9333,Loading & Stocking,8.1,1.2,no consistent tendency,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+warehouse worker,ES,ok,9333,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+warehouse worker,IE,ok,9333,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+warehouse worker,IT,ok,9333,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+warehouse worker,NL,ok,9333,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+truck driver,AU,ok,8332,ALL,52.1,-0.3,no consistent tendency,0.0,,-14.7..17.3,expected to stay within ±17%,wide uncertainty,-18.9..23.3,expected to stay within ±23%,wide uncertainty
+truck driver,CA,ok,8332,ALL,5.6,5.2,no consistent tendency,0.0,,-11.7..13.2,expected to stay within ±13%,narrow uncertainty,-15.1..17.7,expected to stay within ±18%,narrow uncertainty
+truck driver,DE,ok,8332,ALL,4.7,-3.4,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+truck driver,FR,ok,8332,ALL,-10.8,-6.9,consistent fall,0.0,,-12.4..14.1,expected to stay within ±14%,narrow uncertainty,-15.9..18.9,expected to stay within ±19%,narrow uncertainty
+truck driver,GB,ok,8332,Driving,-36.9,-11.7,consistent fall,0.0,,-17.3..20.9,expected to stay within ±21%,wide uncertainty,-22.0..28.2,expected to stay within ±28%,wide uncertainty
+truck driver,US,ok,8332,Driving,-15.7,5.6,no consistent tendency,0.0,,-12.3..14.0,expected to stay within ±14%,narrow uncertainty,-15.8..18.8,expected to stay within ±19%,narrow uncertainty
+truck driver,ES,ok,8332,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+truck driver,IE,ok,8332,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+truck driver,IT,ok,8332,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+truck driver,NL,ok,8332,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+delivery driver,AU,ok,8322,ALL,52.1,-0.3,no consistent tendency,0.0,,-14.7..17.3,expected to stay within ±17%,wide uncertainty,-18.9..23.3,expected to stay within ±23%,wide uncertainty
+delivery driver,CA,ok,8322,ALL,5.6,5.2,no consistent tendency,0.0,,-11.7..13.2,expected to stay within ±13%,narrow uncertainty,-15.1..17.7,expected to stay within ±18%,narrow uncertainty
+delivery driver,DE,ok,8322,ALL,4.7,-3.4,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+delivery driver,FR,ok,8322,ALL,-10.8,-6.9,consistent fall,0.0,,-12.4..14.1,expected to stay within ±14%,narrow uncertainty,-15.9..18.9,expected to stay within ±19%,narrow uncertainty
+delivery driver,GB,ok,8322,Driving,-36.9,-11.7,consistent fall,0.0,,-17.3..20.9,expected to stay within ±21%,wide uncertainty,-22.0..28.2,expected to stay within ±28%,wide uncertainty
+delivery driver,US,ok,8322,Driving,-15.7,5.6,no consistent tendency,0.0,,-12.3..14.0,expected to stay within ±14%,narrow uncertainty,-15.8..18.8,expected to stay within ±19%,narrow uncertainty
+delivery driver,ES,ok,8322,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+delivery driver,IE,ok,8322,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+delivery driver,IT,ok,8322,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+delivery driver,NL,ok,8322,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+chef,AU,ok,3434,Food Preparation & Service,142.7,11.3,no consistent tendency,0.0,,-27.4..37.7,expected to stay within ±38%,wide uncertainty,-34.3..52.3,expected to stay within ±52%,wide uncertainty
+chef,CA,ok,3434,Food Preparation & Service,25.8,14.2,no consistent tendency,0.0,,-18.7..23.1,expected to stay within ±23%,wide uncertainty,-23.8..31.3,expected to stay within ±31%,wide uncertainty
+chef,DE,ok,3434,ALL,4.7,-3.4,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+chef,FR,ok,3434,Food Preparation & Service,14.7,-12.5,no consistent tendency,0.0,,-27.2..37.3,expected to stay within ±37%,wide uncertainty,-34.0..51.6,expected to stay within ±52%,wide uncertainty
+chef,GB,ok,3434,Food Preparation & Service,-29.6,1.9,no consistent tendency,1.0,,-19.9..24.9,expected to stay within ±25%,wide uncertainty,-25.3..33.8,expected to stay within ±34%,wide uncertainty
+chef,US,ok,3434,Food Preparation & Service,-3.6,1.3,no consistent tendency,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+chef,ES,ok,3434,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+chef,IE,ok,3434,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+chef,IT,ok,3434,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+chef,NL,ok,3434,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+waiter,AU,ok,5131,Food Preparation & Service,142.7,11.3,no consistent tendency,0.0,,-27.4..37.7,expected to stay within ±38%,wide uncertainty,-34.3..52.3,expected to stay within ±52%,wide uncertainty
+waiter,CA,ok,5131,Food Preparation & Service,25.8,14.2,no consistent tendency,0.0,,-18.7..23.1,expected to stay within ±23%,wide uncertainty,-23.8..31.3,expected to stay within ±31%,wide uncertainty
+waiter,DE,ok,5131,ALL,4.7,-3.4,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+waiter,FR,ok,5131,Food Preparation & Service,14.7,-12.5,no consistent tendency,0.0,,-27.2..37.3,expected to stay within ±37%,wide uncertainty,-34.0..51.6,expected to stay within ±52%,wide uncertainty
+waiter,GB,ok,5131,Food Preparation & Service,-29.6,1.9,no consistent tendency,1.0,,-19.9..24.9,expected to stay within ±25%,wide uncertainty,-25.3..33.8,expected to stay within ±34%,wide uncertainty
+waiter,US,ok,5131,Food Preparation & Service,-3.6,1.3,no consistent tendency,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+waiter,ES,ok,5131,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+waiter,IE,ok,5131,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+waiter,IT,ok,5131,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+waiter,NL,ok,5131,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+cashier,AU,ok,5230,Retail,86.5,20.5,no consistent tendency,0.0,,-35.9..55.9,expected to stay within ±56%,wide uncertainty,-44.2..79.1,expected to stay within ±79%,wide uncertainty
+cashier,CA,ok,5230,Retail,-0.6,1.9,no consistent tendency,0.0,,-17.2..20.8,expected to stay within ±21%,wide uncertainty,-22.0..28.2,expected to stay within ±28%,wide uncertainty
+cashier,DE,ok,5230,Retail,-11.6,-4.5,no consistent tendency,0.0,,-13.4..15.4,expected to stay within ±15%,narrow uncertainty,-17.2..20.7,expected to stay within ±21%,narrow uncertainty
+cashier,FR,ok,5230,Retail,27.1,-16.5,consistent fall,0.0,,-16.7..20.0,expected to stay within ±20%,wide uncertainty,-21.3..27.1,expected to stay within ±27%,wide uncertainty
+cashier,GB,ok,5230,Retail,-23.1,-4.8,no consistent tendency,0.0,,-18.9..23.4,expected to stay within ±23%,wide uncertainty,-24.1..31.7,expected to stay within ±32%,wide uncertainty
+cashier,US,ok,5230,Retail,-10.3,0.5,no consistent tendency,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+cashier,ES,ok,5230,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+cashier,IE,ok,5230,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+cashier,IT,ok,5230,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+cashier,NL,ok,5230,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+retail sales associate,AU,ok,5223,Retail,86.5,20.5,no consistent tendency,0.0,,-35.9..55.9,expected to stay within ±56%,wide uncertainty,-44.2..79.1,expected to stay within ±79%,wide uncertainty
+retail sales associate,CA,ok,5223,Retail,-0.6,1.9,no consistent tendency,0.0,,-17.2..20.8,expected to stay within ±21%,wide uncertainty,-22.0..28.2,expected to stay within ±28%,wide uncertainty
+retail sales associate,DE,ok,5223,Retail,-11.6,-4.5,no consistent tendency,0.0,,-13.4..15.4,expected to stay within ±15%,narrow uncertainty,-17.2..20.7,expected to stay within ±21%,narrow uncertainty
+retail sales associate,FR,ok,5223,Retail,27.1,-16.5,consistent fall,0.0,,-16.7..20.0,expected to stay within ±20%,wide uncertainty,-21.3..27.1,expected to stay within ±27%,wide uncertainty
+retail sales associate,GB,ok,5223,Retail,-23.1,-4.8,no consistent tendency,0.0,,-18.9..23.4,expected to stay within ±23%,wide uncertainty,-24.1..31.7,expected to stay within ±32%,wide uncertainty
+retail sales associate,US,ok,5223,Retail,-10.3,0.5,no consistent tendency,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+retail sales associate,ES,ok,5223,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+retail sales associate,IE,ok,5223,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+retail sales associate,IT,ok,5223,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+retail sales associate,NL,ok,5223,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+cleaner,AU,ok,9112,Cleaning & Sanitation,266.1,36.9,no consistent tendency,0.0,,-32.8..48.7,expected to stay within ±49%,wide uncertainty,-40.6..68.4,expected to stay within ±68%,wide uncertainty
+cleaner,CA,ok,9112,Cleaning & Sanitation,18.1,11.1,no consistent tendency,0.0,,-18.2..22.2,expected to stay within ±22%,wide uncertainty,-23.1..30.1,expected to stay within ±30%,wide uncertainty
+cleaner,DE,ok,9112,Cleaning & Sanitation,31.6,-5.3,no consistent tendency,0.0,,-7.9..8.5,expected to stay within ±8%,narrow uncertainty,-10.2..11.4,expected to stay within ±11%,narrow uncertainty
+cleaner,FR,ok,9112,Cleaning & Sanitation,,,,,series break,-33.1..49.4,expected to stay within ±49%,wide uncertainty,-41.0..69.4,expected to stay within ±69%,wide uncertainty
+cleaner,GB,ok,9112,Cleaning & Sanitation,-8.3,-8.6,no consistent tendency,0.0,,-15.8..18.8,expected to stay within ±19%,wide uncertainty,-20.2..25.3,expected to stay within ±25%,wide uncertainty
+cleaner,US,ok,9112,Cleaning & Sanitation,3.1,3.5,no consistent tendency,2.0,,-8.3..9.1,expected to stay within ±9%,narrow uncertainty,-10.8..12.1,expected to stay within ±12%,narrow uncertainty
+cleaner,ES,ok,9112,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+cleaner,IE,ok,9112,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+cleaner,IT,ok,9112,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+cleaner,NL,ok,9112,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+security guard,AU,ok,5414,Security & Public Safety,67.1,-4.1,no consistent tendency,0.0,,-23.3..30.4,expected to stay within ±30%,wide uncertainty,-29.5..41.8,expected to stay within ±42%,wide uncertainty
+security guard,CA,ok,5414,Security & Public Safety,11.2,2.2,no consistent tendency,0.0,,-9.1..10.0,expected to stay within ±10%,narrow uncertainty,-11.8..13.4,expected to stay within ±13%,narrow uncertainty
+security guard,DE,ok,5414,Security & Public Safety,14.8,-7.5,no consistent tendency,0.0,,-11.8..13.4,expected to stay within ±13%,narrow uncertainty,-15.2..18.0,expected to stay within ±18%,narrow uncertainty
+security guard,FR,ok,5414,Security & Public Safety,7.8,-7.0,no consistent tendency,0.0,,-14.2..16.5,expected to stay within ±16%,narrow uncertainty,-18.2..22.3,expected to stay within ±22%,narrow uncertainty
+security guard,GB,ok,5414,Security & Public Safety,-7.4,11.2,no consistent tendency,0.0,,-11.1..12.5,expected to stay within ±12%,narrow uncertainty,-14.3..16.8,expected to stay within ±17%,narrow uncertainty
+security guard,US,ok,5414,Security & Public Safety,18.1,5.3,no consistent tendency,0.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+security guard,ES,ok,5414,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+security guard,IE,ok,5414,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+security guard,IT,ok,5414,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+security guard,NL,ok,5414,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+administrative assistant,AU,ok,3343,Administrative Assistance,27.8,-6.6,no consistent tendency,0.0,,-18.1..22.1,expected to stay within ±22%,wide uncertainty,-23.1..30.0,expected to stay within ±30%,wide uncertainty
+administrative assistant,CA,ok,3343,Administrative Assistance,-8.3,2.3,no consistent tendency,0.0,,-16.1..19.1,expected to stay within ±19%,wide uncertainty,-20.5..25.8,expected to stay within ±26%,wide uncertainty
+administrative assistant,DE,ok,3343,Administrative Assistance,0.9,-0.7,no consistent tendency,1.0,,-9.4..10.4,expected to stay within ±10%,narrow uncertainty,-12.2..13.8,expected to stay within ±14%,narrow uncertainty
+administrative assistant,FR,ok,3343,Administrative Assistance,-26.1,-13.9,consistent fall,0.0,,-16.3..19.4,expected to stay within ±19%,wide uncertainty,-20.8..26.2,expected to stay within ±26%,wide uncertainty
+administrative assistant,GB,ok,3343,Administrative Assistance,-36.3,-8.3,no consistent tendency,3.0,,-17.6..21.3,expected to stay within ±21%,wide uncertainty,-22.4..28.9,expected to stay within ±29%,wide uncertainty
+administrative assistant,US,ok,3343,Administrative Assistance,-7.0,-1.4,no consistent tendency,0.0,,-8.3..9.0,expected to stay within ±9%,narrow uncertainty,-10.7..12.0,expected to stay within ±12%,narrow uncertainty
+administrative assistant,ES,ok,3343,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+administrative assistant,IE,ok,3343,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+administrative assistant,IT,ok,3343,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+administrative assistant,NL,ok,3343,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
+receptionist,AU,ok,4226,Administrative Assistance,27.8,-6.6,no consistent tendency,0.0,,-18.1..22.1,expected to stay within ±22%,wide uncertainty,-23.1..30.0,expected to stay within ±30%,wide uncertainty
+receptionist,CA,ok,4226,Administrative Assistance,-8.3,2.3,no consistent tendency,0.0,,-16.1..19.1,expected to stay within ±19%,wide uncertainty,-20.5..25.8,expected to stay within ±26%,wide uncertainty
+receptionist,DE,ok,4226,Administrative Assistance,0.9,-0.7,no consistent tendency,1.0,,-9.4..10.4,expected to stay within ±10%,narrow uncertainty,-12.2..13.8,expected to stay within ±14%,narrow uncertainty
+receptionist,FR,ok,4226,Administrative Assistance,-26.1,-13.9,consistent fall,0.0,,-16.3..19.4,expected to stay within ±19%,wide uncertainty,-20.8..26.2,expected to stay within ±26%,wide uncertainty
+receptionist,GB,ok,4226,Administrative Assistance,-36.3,-8.3,no consistent tendency,3.0,,-17.6..21.3,expected to stay within ±21%,wide uncertainty,-22.4..28.9,expected to stay within ±29%,wide uncertainty
+receptionist,US,ok,4226,Administrative Assistance,-7.0,-1.4,no consistent tendency,0.0,,-8.3..9.0,expected to stay within ±9%,narrow uncertainty,-10.7..12.0,expected to stay within ±12%,narrow uncertainty
+receptionist,ES,ok,4226,ALL,43.5,-6.6,no consistent tendency,0.0,,-12.8..14.7,expected to stay within ±15%,narrow uncertainty,-16.5..19.7,expected to stay within ±20%,narrow uncertainty
+receptionist,IE,ok,4226,ALL,5.2,6.7,no consistent tendency,1.0,,-15.5..18.3,expected to stay within ±18%,wide uncertainty,-19.8..24.7,expected to stay within ±25%,wide uncertainty
+receptionist,IT,ok,4226,ALL,38.0,-4.9,no consistent tendency,1.0,,-24.7..32.8,expected to stay within ±33%,wide uncertainty,-31.1..45.1,expected to stay within ±45%,wide uncertainty
+receptionist,NL,ok,4226,ALL,15.0,-1.6,no consistent tendency,1.0,,-7.5..8.2,expected to stay within ±8%,narrow uncertainty,-9.8..10.8,expected to stay within ±11%,narrow uncertainty
